@@ -78,6 +78,11 @@ jobs:
           # action=view, BoardView.aspx …)가 목록으로 분석돼 본문 후보가 안 나왔다
           DETAIL: ${{ github.event.inputs.detail == 'true' && '1' || '' }}
           BRIEF: ${{ github.event.inputs.brief == 'true' && '1' || '' }}
+          # dump 도 gia probe 와 같은 경로로 나가야 결과를 비교할 수 있다 (requests 는 환경변수를 본다).
+          # dump 는 진단할 사이트 주소만 읽으므로 국내 중계를 통째로 쓴다. 깃허브로 가는 길은 빼 둔다
+          HTTPS_PROXY: ${{ secrets.KR_PROXY_URL }}
+          HTTP_PROXY: ${{ secrets.KR_PROXY_URL }}
+          NO_PROXY: github.com,api.github.com,codeload.github.com,objects.githubusercontent.com,pypi.org,files.pythonhosted.org
         run: |
           set -o pipefail
           python scripts/dump_structure.py 2>&1 | tee -a "$PROBE_OUT"
@@ -101,6 +106,7 @@ jobs:
         env:
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
           WORKNET_API_KEY: ${{ secrets.WORKNET_API_KEY }}
+          KR_PROXY_URL: ${{ secrets.KR_PROXY_URL }}  # 국내 중계. 있으면 .kr 사이트는 중계로 읽는다
           SOURCES: ${{ github.event.inputs.sources }}
           DAYS: ${{ github.event.inputs.days }}
           IGNORE_KEYWORDS: ${{ github.event.inputs.ignore_keywords }}
@@ -125,7 +131,11 @@ jobs:
         if: ${{ always() }}
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          # 출력은 공개 브랜치에 올라간다. 중계 주소가 섞였으면 가린다(gia/logsafe.py)
+          KR_PROXY_URL: ${{ secrets.KR_PROXY_URL }}
         run: |
+          # 브랜치를 바꾸기 전에 가린다 — probe-results 로 넘어가면 gia 패키지 파일이 사라진다
+          [ -s "$PROBE_OUT" ] && python -c "import sys; from gia.logsafe import redact; p = sys.argv[1]; t = open(p, encoding='utf-8', errors='replace').read(); open(p, 'w', encoding='utf-8').write(redact(t))" "$PROBE_OUT" || true
           [ -s "$PROBE_OUT" ] || echo "(probe 출력 없음 — urls·sources 입력이 비었거나 단계가 건너뛰어졌다)" > "$PROBE_OUT"
           dest="runs/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.txt"
           git config user.name  "github-actions[bot]"

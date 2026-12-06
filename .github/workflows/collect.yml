@@ -67,6 +67,9 @@ jobs:
         env:
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
           WORKNET_API_KEY: ${{ secrets.WORKNET_API_KEY }}
+          # 국내 중계(네이버 클라우드, 경남 저장소와 같은 값). 있으면 한국 사이트(.kr)는 중계로 읽는다.
+          # 비어 있으면 지금까지처럼 러너 IP 로 나간다 — 수집 로그 첫 줄 '[http] 나가는 경로' 로 확인
+          KR_PROXY_URL: ${{ secrets.KR_PROXY_URL }}
         run: |
           ARGS=""
           if [ "${{ github.event.inputs.backfill_days }}" != "" ] && [ "${{ github.event.inputs.backfill_days }}" != "0" ]; then ARGS="$ARGS --backfill-days ${{ github.event.inputs.backfill_days }}"; fi

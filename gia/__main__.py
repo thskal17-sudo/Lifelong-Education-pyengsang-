@@ -8,6 +8,7 @@ import sys
 from datetime import datetime, timedelta
 from pathlib import Path
 
+from . import logsafe
 from .collectors.base import FetchError, HttpClient
 from .collectors.registry import build_adapter
 from .config import load_bundle
@@ -86,6 +87,7 @@ def _parser() -> argparse.ArgumentParser:
 def main(argv: list[str] | None = None) -> int:
     args = _parser().parse_args(argv)
     logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO, format="%(levelname)s %(name)s: %(message)s", stream=sys.stderr)
+    logsafe.install()  # 국내 중계 주소의 아이디·비밀번호를 로그에서 가린다 — Actions 로그는 공개다
     bundle = load_bundle(Path(args.config_dir))
     store = Store(Path(args.data_dir)).load()
     now = datetime.now(KST)
