@@ -1,26 +1,15 @@
-====================================================================================================
-URL: https://www.pknu.ac.kr/main/163?action=view&no=727224
-status=200 final=https://www.pknu.ac.kr/main/163?action=view&no=727224 encoding=UTF-8 bytes=238074
-title: 공지사항
-
-[BODY candidates]
-   div#wrap.wrapper > section.site-map.notranslate  textlen=1227 :: '대학/대학원 대학(학부) 인문사회과학대학 자연과학대학 경영대학 공과대학 수산과학대학 환경·해양대학 정보융합대학 AX혁신대학(2027. 3. 신설'
-   div#container > div#subCont.container > div.bdCont  textlen=595 :: '작성자,작성일,첨부파일,조회수로 작성된 표 ★★★「2026학년도 부경 더채움 장학금」 안내★★★ 작성자 학생성공지원과 작성일 2026-12-04'
-   div.bdvTxt_wrap > div.bdvTxt > div  textlen=155 :: '2026학년도 부경 더채움 장학금을 아래와 같이 안내하오니 장학금별 자세한 사항은 첨부파일을 참고하시기 바랍니다. 붙임 1. [진로채움장학금] '
-   div#subCont.container > div.bdCont > div.bdvNav  textlen=120 :: '이전글 [채용공고] 국립부경대학교 산학협력단 기간제계약직원(육아휴직대체인력) 채용 공고 2026-12-04 목록 다음글 해양안전 마일리지앱 서비'
-   div#wrap.wrapper > div#container > div#subCont.container  textlen=600 :: '공지사항 작성자,작성일,첨부파일,조회수로 작성된 표 ★★★「2026학년도 부경 더채움 장학금」 안내★★★ 작성자 학생성공지원과 작성일 2026-'
-
-[ATTACH candidates]
-   td.text_l > div.attachedFile > a href=/boardDownload.do?no=81425 onclick= text='1. (최종)진로채움장학신청서 제출서식.hwp'
-   td.text_l > div.attachedFile > a href=/boardDownload.do?no=81426 onclick= text='2. (최종)역량채움장학신청서 제출서식.hwp'
-   td.text_l > div.attachedFile > a href=/boardDownload.do?no=81427 onclick= text='3. 더채움장학금 주요안내사항.hwp'
-   td.text_l > div.attachedFile > a href=/boardDownload.do?no=81425 onclick= text='1. (최종)진로채움장학신청서 제출서식.hwp'
-   td.text_l > div.attachedFile > a href=/boardDownload.do?no=81426 onclick= text='2. (최종)역량채움장학신청서 제출서식.hwp'
-   td.text_l > div.attachedFile > a href=/boardDownload.do?no=81427 onclick= text='3. 더채움장학금 주요안내사항.hwp'
-[DATES] sample: ['2026-12-04', '2026-12-04', '2026-12-04', '2026-12-04']
-24:  default_days: 400
+24:  default_days: 30
 ::group::probe pknu_notice
 INFO httpx: HTTP Request: GET https://www.pknu.ac.kr/robots.txt "HTTP/1.1 200 OK"
 INFO httpx: HTTP Request: GET https://www.pknu.ac.kr/main/163 "HTTP/1.1 200 OK"
-[probe] 국립부경대학교 공지사항 (강사 채용): 목록 0건
+INFO httpx: HTTP Request: GET https://www.pknu.ac.kr/main/163?action=view&no=727224 "HTTP/1.1 200 OK"
+[probe] keywords 무시: 목록 전부 표시
+[probe] 국립부경대학교 공지사항 (강사 채용): 목록 22건
+  - 2026-12-04 | 국립부경대학교 | ★★★「2026학년도 부경 더채움 장학금」 안내★★★ | https://www.pknu.ac.kr/main/163?action=view&no=727224
+  - 2026-11-30 | 국립부경대학교 | 2026-동계 계절수업 수강료 납부 안내 | https://www.pknu.ac.kr/main/163?action=view&no=727165
+  - 2026-11-30 | 국립부경대학교 | #### [나의 취업 성공기(3차) - AI 시대, 나만의 경쟁력을 만드는 창의성의 힘] 참가 신청 안내  #### | https://www.pknu.ac.kr/main/163?action=view&no=727162
+  - 2026-11-30 | 국립부경대학교 | [교수학습지원팀] 2026학년도 12월 학습법 특강 신청 안내(대면) | https://www.pknu.ac.kr/main/163?action=view&no=727161
+  - 2026-11-23 | 국립부경대학교 | [교수학습지원팀] 2026학년도 동계 스피치 역량 강화 캠프 신청 안내 | https://www.pknu.ac.kr/main/163?action=view&no=727101
+[detail] 본문 160자 · 마감 None (unknown, 'None') · 점수 0 ['-30 핵심어 없음'] · 분야 other
+[posting] 제외: 
 ::endgroup::
