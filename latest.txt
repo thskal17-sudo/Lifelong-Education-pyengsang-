@@ -81,7 +81,7 @@ title: Error
 body (short): <!DOCTYPE html> <html> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, user-scalable=no"> <title>Error</title> </head> <style> .content { position:absolute; top:calc(50% - 100px); left:calc(50% - 293px); } .img { display: inline-block; vertical-align: middle; } .text_content { display: inline-block; vertical-align: middle; margin-left: 30px; } .title { margin-bottom: 20px; font-size: 24px; font-weight: bold; color: #EA7D6D; } .text { font-family: 'Dotum'; font-size: 13px; line-height: 1.6; font-weight: bold; color: #777; } .btn { margin: 30px auto 0px auto; pad
 ====================================================================================================
 URL: https://cms.ks.ac.kr/kscec/main.do
-  FETCH ERROR: HTTPConnectionPool(host='211.233.208.110', port=8888): Read timed out. (read timeout=25)
+  FETCH ERROR: HTTPConnectionPool(host='***', port=8888): Read timed out. (read timeout=25)
 ::group::probe masan_lifelong
 INFO gia.http: [http] 나가는 경로: 한국 사이트(.kr)는 국내 중계(KR_PROXY_URL), 나머지는 러너 IP 직접
 INFO httpx: HTTP Request: GET https://lifelong.masan.ac.kr/robots.txt "HTTP/1.1 302 Found"
