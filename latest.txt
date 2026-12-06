@@ -1,105 +1,26 @@
 ====================================================================================================
-URL: https://soc.inje.ac.kr
-status=403 final=https://soc.inje.ac.kr/ encoding=ascii bytes=199
-title: 403 Forbidden
-body (short): <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN"> <html><head> <title>403 Forbidden</title> </head><body> <h1>Forbidden</h1> <p>You don't have permission to access this resource.</p> </body></html> 
-====================================================================================================
-URL: https://life.kaya.ac.kr
-  (connect failed, retrying once: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without)
-  FETCH ERROR: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-====================================================================================================
-URL: https://ps.pknu.ac.kr
-  (connect failed, retrying once: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without)
-  FETCH ERROR: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-====================================================================================================
-URL: https://www.pknu.ac.kr/main/163
-status=200 final=https://www.pknu.ac.kr/main/163 encoding=UTF-8 bytes=241949
+URL: https://www.pknu.ac.kr/main/163?action=view&no=727224
+status=200 final=https://www.pknu.ac.kr/main/163?action=view&no=727224 encoding=UTF-8 bytes=238074
 title: 공지사항
 
-[TABLE] div#container > div#subCont.container > table.brdList  rows=24
-   row: tr.noti -> td.bdlNum.noti:NOTICE | td.bdlTitle.notranslate:★★★「2026학년도 부경 더채움 장학금」 안내 | td.bdlFile: | td.bdlUser:학생성공지원과 | td.bdlDate:2026-12-04 | td.bdlCount:9489
-      td.bdlNum.noti :: own='NOTICE' all='NOTICE'
-      td.bdlTitle.notranslate :: own='' all='★★★「2026학년도 부경 더채움 장학금」 안내★★★'
-      a href=?action=view&no=727224 onclick= :: own='★★★「2026학년도 부경 더채움 장학금」 안내★★★' all='★★★「2026학년도 부경 더채움 장학금」 안내★★★'
-      td.bdlUser :: own='학생성공지원과' all='학생성공지원과'
-      td.bdlDate :: own='2026-12-04' all='2026-12-04'
-      td.bdlCount :: own='9489' all='9489'
-[DATES] sample: ['2026-12-04', '2026-11-30', '2026-11-30', '2026-11-30', '2026-11-23']
+[BODY candidates]
+   div#wrap.wrapper > section.site-map.notranslate  textlen=1227 :: '대학/대학원 대학(학부) 인문사회과학대학 자연과학대학 경영대학 공과대학 수산과학대학 환경·해양대학 정보융합대학 AX혁신대학(2027. 3. 신설'
+   div#container > div#subCont.container > div.bdCont  textlen=595 :: '작성자,작성일,첨부파일,조회수로 작성된 표 ★★★「2026학년도 부경 더채움 장학금」 안내★★★ 작성자 학생성공지원과 작성일 2026-12-04'
+   div.bdvTxt_wrap > div.bdvTxt > div  textlen=155 :: '2026학년도 부경 더채움 장학금을 아래와 같이 안내하오니 장학금별 자세한 사항은 첨부파일을 참고하시기 바랍니다. 붙임 1. [진로채움장학금] '
+   div#subCont.container > div.bdCont > div.bdvNav  textlen=120 :: '이전글 [채용공고] 국립부경대학교 산학협력단 기간제계약직원(육아휴직대체인력) 채용 공고 2026-12-04 목록 다음글 해양안전 마일리지앱 서비'
+   div#wrap.wrapper > div#container > div#subCont.container  textlen=600 :: '공지사항 작성자,작성일,첨부파일,조회수로 작성된 표 ★★★「2026학년도 부경 더채움 장학금」 안내★★★ 작성자 학생성공지원과 작성일 2026-'
 
-[ANCHORS] most common link paths
-   x15 tbody > tr > td.bdlTitle > a  href=?action=view&no=727226  text='★글로벌커넥트카페(GCC) 12월 행사- Hot Chocolate Day'
-      row? tr :: '7075 ★글로벌커넥트카페(GCC) 12월 행사- Hot Chocolate Day 안내★ 글로벌어학교육센터 2026-12-04 7557'
-   x8 tbody > tr.noti > td.bdlTitle.notranslate > a  href=?action=view&no=727224  text='★★★「2026학년도 부경 더채움 장학금」 안내★★★'
-      row? tr.noti :: 'NOTICE ★★★「2026학년도 부경 더채움 장학금」 안내★★★ 학생성공지원과 2026-12-04 9489'
-
-[LINKS] board candidates (14)
-   '공지사항' -> https://www.pknu.ac.kr/main/163
-   '학내 소식지' -> https://www.pknu.ac.kr/main/437
-   '자유게시판' -> https://www.pknu.ac.kr/main/141
-   '★현직자멘토링 캠프 2차(수·해양계/공기업·공공기관) ' -> https://www.pknu.ac.kr/main/163?action=view&no=727086
-   '[국비무료] 취업 준비의 시작, AI·SW 실무로! 2' -> https://www.pknu.ac.kr/main/163?action=view&no=726820
-   '해양안전 마일리지앱 서비스기획 공모전 참가자 모집 안내' -> https://www.pknu.ac.kr/main/163?action=view&no=727225
-====================================================================================================
-URL: https://ce.dit.ac.kr/dit/
-status=200 final=https://ce.dit.ac.kr/dit/ encoding=utf-8 bytes=1862
-title: Error
-body (short): <!DOCTYPE html> <html> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, user-scalable=no"> <title>Error</title> </head> <style> .content { position:absolute; top:calc(50% - 100px); left:calc(50% - 293px); } .img { display: inline-block; vertical-align: middle; } .text_content { display: inline-block; vertical-align: middle; margin-left: 30px; } .title { margin-bottom: 20px; font-size: 24px; font-weight: bold; color: #EA7D6D; } .text { font-family: 'Dotum'; font-size: 13px; line-height: 1.6; font-weight: bold; color: #777; } .btn { margin: 30px auto 0px auto; pad
-====================================================================================================
-URL: https://cms.ks.ac.kr/kscec/main.do
-  FETCH ERROR: HTTPConnectionPool(host='cms.ks.ac.kr', port=80): Read timed out. (read timeout=25)
-24:  default_days: 120
-::group::probe gnu_lifelong
-INFO httpx: HTTP Request: GET https://longlife.gnu.ac.kr/robots.txt "HTTP/1.1 200 "
-[probe] 경상국립대학교 평생교육원: 목록 실패 — robots.txt 차단: https://longlife.gnu.ac.kr/board.jsp?sID=0401
-[probe] keywords 무시: 목록 전부 표시
-::endgroup::
-::group::probe kyungnam_lifelong
-INFO httpx: HTTP Request: GET https://www.kyungnam.ac.kr/robots.txt "HTTP/1.1 200 OK"
-[probe] 경남대학교 평생교육원 채용공고: 목록 실패 — robots.txt 차단: https://www.kyungnam.ac.kr/cce/14630/subview.do?page=1
-[probe] keywords 무시: 목록 전부 표시
-::endgroup::
-::group::probe kyungnam_lifelong_notice
-INFO httpx: HTTP Request: GET https://www.kyungnam.ac.kr/robots.txt "HTTP/1.1 200 OK"
-[probe] 경남대학교 평생교육원 공지사항: 목록 실패 — robots.txt 차단: https://www.kyungnam.ac.kr/cce/3489/subview.do?page=1
-[probe] keywords 무시: 목록 전부 표시
-::endgroup::
-::group::probe dist_lifelong
-INFO httpx: HTTP Request: GET https://center.dist.ac.kr/robots.txt "HTTP/1.1 302 302"
-INFO httpx: HTTP Request: GET https://center.dist.ac.kr/resources/robots.txt "HTTP/1.1 200 200"
-INFO httpx: HTTP Request: GET https://center.dist.ac.kr/center/CMS/Board/Board.do?mCode=MN052&page=1 "HTTP/1.1 200 200"
-INFO httpx: HTTP Request: GET https://center.dist.ac.kr/center/CMS/Board/Board.do?mCode=MN052&page=1&mode=view&mgr_seq=12&board_seq=73581 "HTTP/1.1 200 200"
-[probe] keywords 무시: 목록 전부 표시
-[probe] 동원과학기술대학교 평생교육원 공지사항 (양산): 목록 3건
-  - 2026-11-09 | 평생교육원 | 2026년도 겨울학기 시민평생교육강좌 수강생 모집 | https://center.dist.ac.kr/center/CMS/Board/Board.do?mCode=MN052&page=1&mode=view&mgr_seq=12&board_seq=73581
-  - 2026-10-07 | 평생교육원 | 방문간호간호조무사 양성과정 10기 모집 | https://center.dist.ac.kr/center/CMS/Board/Board.do?mCode=MN052&page=1&mode=view&mgr_seq=12&board_seq=73378
-  - 2026-08-11 | 평생교육원 | 2026년도 가을학기 시민평생교육강좌 수강생 모집 | https://center.dist.ac.kr/center/CMS/Board/Board.do?mCode=MN052&page=1&mode=view&mgr_seq=12&board_seq=72961
-[detail] 본문 982자 · 마감 None (unknown, 'None') · 점수 0 ['제외: 수강생 모집(수강생 모집)'] · 분야 lifelong
-  [date?] 2026-11-09
-  [date?] 1. 정규모집 : 11월 09일(월) ~12월 개강 전
-  [date?] * 개강 후 접수 가능하나 차감금액 없음(환불포함)
-  [date?] 2. 접수방법 : 홈페이지, 유선, 방문, 中 택1
-  [date?] 3. 수강료 납부(계좌이체) : 국민은행 843701-01-213065(동원과학기술대학교)
-  [date?] * 올테니스아카데미 강좌 신청 문의전화 : 010-9801-2070, 010-9919-6405번입니다. [전화가 안될시 문자로 수강 신청 남겨 주시면 됩니다(ex : 성명, 생년월일, 핸드폰 번호) ]
-  [date?] - 테니스 입금계좌 : 부산은행 101-2063-8875-03 (동원과학기술대학교)
-  [date?] * 골프아카데미 강좌 신청 문의전화 : 010-9503-8345(이창호 프로)입니다
-  [date?] - 골프 아카데미 입금계좌 : 부산은행 101-2063-8873-00(동원과학기술대학교)
-  [date?] 2026-10-07
-[posting] 제외: 
-::endgroup::
-::group::probe dist_lifelong_instructor
-INFO httpx: HTTP Request: GET https://center.dist.ac.kr/robots.txt "HTTP/1.1 302 302"
-INFO httpx: HTTP Request: GET https://center.dist.ac.kr/resources/robots.txt "HTTP/1.1 200 200"
-INFO httpx: HTTP Request: GET https://center.dist.ac.kr/center/CMS/Board/Board.do?mCode=MN055&searchCategory=c003&page=1 "HTTP/1.1 200 200"
-[probe] keywords 무시: 목록 전부 표시
-[probe] 동원과학기술대학교 평생교육원 강사지원: 목록 0건
-::endgroup::
-::group::probe gndc_lifelong
-INFO httpx: HTTP Request: GET https://psl.gc.ac.kr/robots.txt "HTTP/1.1 200 OK"
-[probe] 국립창원대학교 거창캠퍼스 평생교육원 (구 경남도립거창대학): 목록 실패 — robots.txt 차단: https://psl.gc.ac.kr/P0401/F0001.asp?page=1
-[probe] keywords 무시: 목록 전부 표시
-::endgroup::
-::group::probe donga_lifelong
-INFO httpx: HTTP Request: GET https://donga-edu.donga.ac.kr/robots.txt "HTTP/1.1 200 OK"
-[probe] 동아대학교 부설 평생교육원 공지사항: 목록 실패 — robots.txt 차단: https://donga-edu.donga.ac.kr/community_notice/list.aspx?board_code=NOTICE&page=1
-[probe] keywords 무시: 목록 전부 표시
+[ATTACH candidates]
+   td.text_l > div.attachedFile > a href=/boardDownload.do?no=81425 onclick= text='1. (최종)진로채움장학신청서 제출서식.hwp'
+   td.text_l > div.attachedFile > a href=/boardDownload.do?no=81426 onclick= text='2. (최종)역량채움장학신청서 제출서식.hwp'
+   td.text_l > div.attachedFile > a href=/boardDownload.do?no=81427 onclick= text='3. 더채움장학금 주요안내사항.hwp'
+   td.text_l > div.attachedFile > a href=/boardDownload.do?no=81425 onclick= text='1. (최종)진로채움장학신청서 제출서식.hwp'
+   td.text_l > div.attachedFile > a href=/boardDownload.do?no=81426 onclick= text='2. (최종)역량채움장학신청서 제출서식.hwp'
+   td.text_l > div.attachedFile > a href=/boardDownload.do?no=81427 onclick= text='3. 더채움장학금 주요안내사항.hwp'
+[DATES] sample: ['2026-12-04', '2026-12-04', '2026-12-04', '2026-12-04']
+24:  default_days: 400
+::group::probe pknu_notice
+INFO httpx: HTTP Request: GET https://www.pknu.ac.kr/robots.txt "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: GET https://www.pknu.ac.kr/main/163 "HTTP/1.1 200 OK"
+[probe] 국립부경대학교 공지사항 (강사 채용): 목록 0건
 ::endgroup::
