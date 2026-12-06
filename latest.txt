@@ -4,9 +4,13 @@ status=200 final=https://soc.inje.ac.kr/m/ encoding=euc-kr bytes=42969
 title: 인제대학교 부설 미래교육원
 
 [TABLE] div#p1796283229 > table  rows=3
+   row: tr -> td:오늘 하루
+            열지않음 | td: | td:오늘 하루
+            열지않음
    row: tr -> td:
 
 [TABLE] tr > td > table  rows=2
+   row: tr -> td:
    row: tr -> td:오늘 하루
             열지않음
       td :: own='' all='오늘 하루\n            열지않음'
@@ -30,6 +34,10 @@ title: 인제대학교 부설 미래교육원
       row? li :: '[12/04] 2026학년도 겨울학기 모집요강'
    x4 div.con_area > ul > li.small > a  href=edu/01.php  text='수강신청하기 수강과목 안내 및 신청하기'
       row? li.small :: '수강신청하기 수강과목 안내 및 신청하기'
+   x1 div.top_link > ul > li > a  href=https://www.gndamoa.or.kr/ {'target': '_blank'} text='경상남도평생교육진흥원'
+      row? li :: '경상남도평생교육진흥원'
+   x1 section#comm_wrap.clearfix > div.comm_area > div.cs_box > a  href=tel:0553203484  text='상담 및 문의 055-320-3484 FAX. 055-320-3531 평'
+      row? div.cs_box :: '상담 및 문의 055-320-3484 FAX. 055-320-3531 평일 : 09:00 ~ 17:00 토,일,공휴일 휴무'
 
 [LINKS] board candidates (10)
    '- 공지사항' -> https://soc.inje.ac.kr/m/credit/03.php
@@ -38,6 +46,10 @@ title: 인제대학교 부설 미래교육원
    '[12/04] 2026학년도 겨울학기 모집요강' -> https://soc.inje.ac.kr/m/comm/01.php?bbs_id=notice&doc_num=303
    '[11/11] 2027년 산림치유지도사 평가(시험) 시' -> https://soc.inje.ac.kr/m/comm/01.php?bbs_id=notice&doc_num=302
    '[08/25] [무료특강안내] 여름철 피부 케어 화장품' -> https://soc.inje.ac.kr/m/comm/01.php?bbs_id=notice&doc_num=299
+   '[08/18] [무료특강안내] AI 시대, 드론·액션캠' -> https://soc.inje.ac.kr/m/comm/01.php?bbs_id=notice&doc_num=296
+   '[08/14] 2026학년도 미래교육원 가을학기 모집요' -> https://soc.inje.ac.kr/m/comm/01.php?bbs_id=notice&doc_num=294
+   '수강생 모집요강 모집요강을 다운로드하여 보세요!' -> https://soc.inje.ac.kr/bbs/download.php?&bbs_id=ebook&page=&type=1&doc_num=1
+   '강좌제안하기 강사회원님 강좌제안 신청하기' -> https://soc.inje.ac.kr/m/propose/01.php
 ====================================================================================================
 URL: https://life.kaya.ac.kr
 status=200 final=https://life.kaya.ac.kr/ encoding=utf-8 bytes=25039
@@ -66,30 +78,11 @@ title: 가야대학교
       row? li :: '장애인활동지원사 교육신청 상시모집 안내(1월 .. ※상시모집\n\n기간 : ~ 충원 완료 시점\n.. 2026-11-09'
    x3 div#tab2.tab_content > ul.boardlist > li > a  href=javascript:moveDetail('BBSMSTR_000000000464','22080','1') {'title': '2024년 생활비 줄이기 도움되는 유용한 사이트 모음 상세보기'} text='2024년 생활비 줄이기 도움되는 유용한 사이.. 보험료 줄이기 - 보험'
       row? li :: '2024년 생활비 줄이기 도움되는 유용한 사이.. 보험료 줄이기 - 보험료계산 보험사별 보험료 .. 2024-01-28'
+   x3 div.inner > ul.photolist > li > a  href=javascript:moveDetail('BBSMSTR_000000000463','32454','1') {'title': '장애인활동지원사 223차 표준과정 수료 상세보기'} text='장애인활동지원사 223차 표준과정 수료'
+      row? li :: '장애인활동지원사 223차 표준과정 수료'
+   x1 div.quick2 > ul.list2 > li > a  href=  text='장애인활동지원사 교육과정'
+      row? li :: '장애인활동지원사 교육과정'
 
 [LINKS] board candidates (2)
    '자유게시판' -> https://life.kaya.ac.kr/board/basic.do?bbsId=BBSMSTR_000000000464
    '공지사항' -> https://life.kaya.ac.kr/board/basic.do?bbsId=BBSMSTR_000000000462
-====================================================================================================
-URL: https://ps.pknu.ac.kr
-  (connect failed, retrying once: HTTPSConnectionPool(host='ps.pknu.ac.kr', port=443): Max retries exceeded with u)
-  FETCH ERROR: HTTPSConnectionPool(host='ps.pknu.ac.kr', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without respo
-====================================================================================================
-URL: https://ce.dit.ac.kr/dit/
-status=200 final=https://ce.dit.ac.kr/dit/ encoding=utf-8 bytes=1862
-title: Error
-body (short): <!DOCTYPE html> <html> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, user-scalable=no"> <title>Error</title> </head> <style> .content { position:absolute; top:calc(50% - 100px); left:calc(50% - 293px); } .img { display: inline-block; vertical-align: middle; } .text_content { display: inline-block; vertical-align: middle; margin-left: 30px; } .title { margin-bottom: 20px; font-size: 24px; font-weight: bold; color: #EA7D6D; } .text { font-family: 'Dotum'; font-size: 13px; line-height: 1.6; font-weight: bold; color: #777; } .btn { margin: 30px auto 0px auto; pad
-====================================================================================================
-URL: https://cms.ks.ac.kr/kscec/main.do
-  FETCH ERROR: HTTPConnectionPool(host='***', port=8888): Read timed out. (read timeout=25)
-::group::probe masan_lifelong
-INFO gia.http: [http] 나가는 경로: 한국 사이트(.kr)는 국내 중계(KR_PROXY_URL), 나머지는 러너 IP 직접
-INFO httpx: HTTP Request: GET https://lifelong.masan.ac.kr/robots.txt "HTTP/1.1 302 Found"
-INFO httpx: HTTP Request: GET https://www.masan.ac.kr/err/wp_18.html "HTTP/1.1 200 OK"
-INFO httpx: HTTP Request: GET https://lifelong.masan.ac.kr/board/000001 "HTTP/1.1 200 OK"
-INFO httpx: HTTP Request: GET https://lifelong.masan.ac.kr/boardview/000001/296 "HTTP/1.1 200 OK"
-[probe] 마산대학교 평생교육원 공지사항: 목록 1건
-  - 2026-11-10 | 마산대학교 평생교육원 | 2027학년도 1학기 창원특례시 · 함안군 위탁 평생교육과정 신규강좌 개설 제안 공모 안내 | https://lifelong.masan.ac.kr/boardview/000001/296
-[detail] 본문 807자 · 마감 2026-12-24 23:59:00+09:00 (fixed, '12.24.(목)') · 점수 90 ['+45 강좌 개설 제안(강좌 개설 제안)', '+20 채용어(공모)', '+10 강의어(강의)', '+15 부·울·경 지역'] · 분야 lifelong
-[posting] 포함: 2027학년도 1학기 창원특례시 · 함안군 위탁 평생교육과정 신규강좌 개설 제안 공모 안내
-::endgroup::

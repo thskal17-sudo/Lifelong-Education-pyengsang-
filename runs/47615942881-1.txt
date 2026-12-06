@@ -1,0 +1,88 @@
+====================================================================================================
+URL: https://soc.inje.ac.kr
+status=200 final=https://soc.inje.ac.kr/m/ encoding=euc-kr bytes=42969
+title: 인제대학교 부설 미래교육원
+
+[TABLE] div#p1796283229 > table  rows=3
+   row: tr -> td:오늘 하루
+            열지않음 | td: | td:오늘 하루
+            열지않음
+   row: tr -> td:
+
+[TABLE] tr > td > table  rows=2
+   row: tr -> td:
+   row: tr -> td:오늘 하루
+            열지않음
+      td :: own='' all='오늘 하루\n            열지않음'
+      p :: own='' all='오늘 하루\n            열지않음'
+      span :: own='오늘 하루\n            열지않음' all='오늘 하루\n            열지않음'
+
+[LIST] div.comm_area > div.notice_area > ul.notice_li  items=5
+   li: li -> [12/04] 2026학년도 겨울학기 모집요강
+      a.lastest href=/m/comm/01.php?bbs_id=notice&doc_num=303 onclick= :: own='[12/04] 2026학년도 겨울학기 모집요강' all='[12/04] 2026학년도 겨울학기 모집요강'
+
+[LIST] section#company_wrap.clearfix > div.con_area > ul  items=4
+   li: li.small -> 수강신청하기 수강과목 안내 및 신청하기
+      a href=edu/01.php onclick= :: own='' all='수강신청하기 수강과목 안내 및 신청하기'
+      div.tit :: own='' all='수강신청하기 수강과목 안내 및 신청하기'
+      strong :: own='수강신청하기' all='수강신청하기'
+      span :: own='수강과목 안내 및 신청하기' all='수강과목 안내 및 신청하기'
+[DATES] sample: ['2024-04-11', '2024-04-11', '2024-04-11', '2023-12-27', '2023-12-27']
+
+[ANCHORS] most common link paths
+   x5 div.notice_area > ul.notice_li > li > a.lastest  href=/m/comm/01.php?bbs_id=notice&doc_num=303  text='[12/04] 2026학년도 겨울학기 모집요강'
+      row? li :: '[12/04] 2026학년도 겨울학기 모집요강'
+   x4 div.con_area > ul > li.small > a  href=edu/01.php  text='수강신청하기 수강과목 안내 및 신청하기'
+      row? li.small :: '수강신청하기 수강과목 안내 및 신청하기'
+   x1 div.top_link > ul > li > a  href=https://www.gndamoa.or.kr/ {'target': '_blank'} text='경상남도평생교육진흥원'
+      row? li :: '경상남도평생교육진흥원'
+   x1 section#comm_wrap.clearfix > div.comm_area > div.cs_box > a  href=tel:0553203484  text='상담 및 문의 055-320-3484 FAX. 055-320-3531 평'
+      row? div.cs_box :: '상담 및 문의 055-320-3484 FAX. 055-320-3531 평일 : 09:00 ~ 17:00 토,일,공휴일 휴무'
+
+[LINKS] board candidates (10)
+   '- 공지사항' -> https://soc.inje.ac.kr/m/credit/03.php
+   '- 공지사항' -> https://soc.inje.ac.kr/m/comm/01.php
+   '- 강사님' -> https://soc.inje.ac.kr/m/mypage/01.php
+   '[12/04] 2026학년도 겨울학기 모집요강' -> https://soc.inje.ac.kr/m/comm/01.php?bbs_id=notice&doc_num=303
+   '[11/11] 2027년 산림치유지도사 평가(시험) 시' -> https://soc.inje.ac.kr/m/comm/01.php?bbs_id=notice&doc_num=302
+   '[08/25] [무료특강안내] 여름철 피부 케어 화장품' -> https://soc.inje.ac.kr/m/comm/01.php?bbs_id=notice&doc_num=299
+   '[08/18] [무료특강안내] AI 시대, 드론·액션캠' -> https://soc.inje.ac.kr/m/comm/01.php?bbs_id=notice&doc_num=296
+   '[08/14] 2026학년도 미래교육원 가을학기 모집요' -> https://soc.inje.ac.kr/m/comm/01.php?bbs_id=notice&doc_num=294
+   '수강생 모집요강 모집요강을 다운로드하여 보세요!' -> https://soc.inje.ac.kr/bbs/download.php?&bbs_id=ebook&page=&type=1&doc_num=1
+   '강좌제안하기 강사회원님 강좌제안 신청하기' -> https://soc.inje.ac.kr/m/propose/01.php
+====================================================================================================
+URL: https://life.kaya.ac.kr
+status=200 final=https://life.kaya.ac.kr/ encoding=utf-8 bytes=25039
+title: 가야대학교
+
+[LIST] div.tab_container > div#tab1.tab_content > ul.boardlist  items=3
+   li: li -> 장애인활동지원사 교육신청 상시모집 안내(1월 .. ※상시모집
+
+기간 : ~ 충원 완료 시점
+.. 2026-11-09
+      a href=javascript:moveDetail('BBSMSTR_000000000462','32435','1') onclick= :: own='' all='장애인활동지원사 교육신청 상시모집 안내(1월 .. ※상시모집\n\n기간 : ~ 충원 완료 시점'
+      p.tit :: own='장애인활동지원사 교육신청 상시모집 안내(1월 ..' all='장애인활동지원사 교육신청 상시모집 안내(1월 ..'
+      p.sub :: own='※상시모집\n\n기간 : ~ 충원 완료 시점\n..' all='※상시모집\n\n기간 : ~ 충원 완료 시점\n..'
+      span.date :: own='2026-11-09' all='2026-11-09'
+
+[LIST] div.tab_container > div#tab2.tab_content > ul.boardlist  items=3
+   li: li -> 2024년 생활비 줄이기 도움되는 유용한 사이.. 보험료 줄이기 - 보험료계산 보험사별 보험료 .. 2024-01-28
+      a href=javascript:moveDetail('BBSMSTR_000000000464','22080','1') onclick= :: own='' all='2024년 생활비 줄이기 도움되는 유용한 사이.. 보험료 줄이기 - 보험료계산 보험사별 보'
+      p.tit :: own='2024년 생활비 줄이기 도움되는 유용한 사이..' all='2024년 생활비 줄이기 도움되는 유용한 사이..'
+      p.sub :: own='보험료 줄이기 - 보험료계산 보험사별 보험료 ..' all='보험료 줄이기 - 보험료계산 보험사별 보험료 ..'
+      span.date :: own='2024-01-28' all='2024-01-28'
+[DATES] sample: ['2026-11-09', '2026-10-13', '2026-10-12', '2024-01-28', '2024-01-18']
+
+[ANCHORS] most common link paths
+   x3 div#tab1.tab_content > ul.boardlist > li > a  href=javascript:moveDetail('BBSMSTR_000000000462','32435','1') {'title': '장애인활동지원사 교육신청 상시모집 안내(1월 수업) 상세보기'} text='장애인활동지원사 교육신청 상시모집 안내(1월 .. ※상시모집\n\n기간 : '
+      row? li :: '장애인활동지원사 교육신청 상시모집 안내(1월 .. ※상시모집\n\n기간 : ~ 충원 완료 시점\n.. 2026-11-09'
+   x3 div#tab2.tab_content > ul.boardlist > li > a  href=javascript:moveDetail('BBSMSTR_000000000464','22080','1') {'title': '2024년 생활비 줄이기 도움되는 유용한 사이트 모음 상세보기'} text='2024년 생활비 줄이기 도움되는 유용한 사이.. 보험료 줄이기 - 보험'
+      row? li :: '2024년 생활비 줄이기 도움되는 유용한 사이.. 보험료 줄이기 - 보험료계산 보험사별 보험료 .. 2024-01-28'
+   x3 div.inner > ul.photolist > li > a  href=javascript:moveDetail('BBSMSTR_000000000463','32454','1') {'title': '장애인활동지원사 223차 표준과정 수료 상세보기'} text='장애인활동지원사 223차 표준과정 수료'
+      row? li :: '장애인활동지원사 223차 표준과정 수료'
+   x1 div.quick2 > ul.list2 > li > a  href=  text='장애인활동지원사 교육과정'
+      row? li :: '장애인활동지원사 교육과정'
+
+[LINKS] board candidates (2)
+   '자유게시판' -> https://life.kaya.ac.kr/board/basic.do?bbsId=BBSMSTR_000000000464
+   '공지사항' -> https://life.kaya.ac.kr/board/basic.do?bbsId=BBSMSTR_000000000462
