@@ -543,6 +543,29 @@ sources:
       www.pknu.ac.kr/main/163 은 ?action=view&no=N 형식이라 이미 수집 중인
       울산대(cec.ulsan.ac.kr/cec/3978)와 같은 CMS 다 — 열리기만 하면 셀렉터는 그대로 쓸 수 있다.
 
+  - id: pknu_notice
+    name: 국립부경대학교 공지사항 (강사 채용)
+    org_type: university
+    tier: 3
+    enabled: true
+    homepage: https://www.pknu.ac.kr
+    region_hint: [부산]
+    adapter:
+      type: html_list
+      org_name: 국립부경대학교
+      list_url: https://www.pknu.ac.kr/main/163
+      row_selector: table.brdList tbody tr
+      title_selector: td.bdlTitle a
+      date_selector: td.bdlDate
+      # 본교 공지사항이라 장학·행사·공모전 글이 하루에도 여러 건 올라온다. 강사를 뽑는 글만
+      keywords: [강사, 교강사, 초빙, 강좌 개설, 위촉]
+      paging: { max_pages: 1 }
+      detail: { fetch: true, body_selector: td.bdvEdit }
+    notes: >-
+      평생교육원(ps.pknu.ac.kr)은 러너에서 여전히 연결이 끊기지만(2026-12-06 probe: RemoteDisconnected),
+      강사 채용 공고가 올라오는 본교 공지사항(www.pknu.ac.kr/main/163)은 열린다(200, table.brdList,
+      제목 td.bdlTitle a → ?action=view&no=N, 날짜 td.bdlDate 'YYYY-MM-DD'). 울산대 평생교육원과 같은 CMS.
+
   - id: donga_lifelong
     name: 동아대학교 부설 평생교육원 공지사항
     org_type: university
