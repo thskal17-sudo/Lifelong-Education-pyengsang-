@@ -1,88 +1,79 @@
 ====================================================================================================
-URL: https://soc.inje.ac.kr
-status=200 final=https://soc.inje.ac.kr/m/ encoding=euc-kr bytes=42969
+URL: https://soc.inje.ac.kr/m/comm/01.php
+status=200 final=https://soc.inje.ac.kr/m/comm/01.php encoding=euc-kr bytes=25242
 title: 인제대학교 부설 미래교육원
+[DATES] sample: []
 
-[TABLE] div#p1796283229 > table  rows=3
-   row: tr -> td:오늘 하루
-            열지않음 | td: | td:오늘 하루
-            열지않음
-   row: tr -> td:
+[RETRY without noise filter]
 
-[TABLE] tr > td > table  rows=2
-   row: tr -> td:
-   row: tr -> td:오늘 하루
-            열지않음
-      td :: own='' all='오늘 하루\n            열지않음'
-      p :: own='' all='오늘 하루\n            열지않음'
-      span :: own='오늘 하루\n            열지않음' all='오늘 하루\n            열지않음'
+[LIST] div.navi_bg > div.nav > ul.subnav1  items=7
+   li: li.navi_set -> 교육원소개 - 원장 인사말 - 연혁 - 직원소개 - 찾아오시는길
+      div :: own='교육원소개' all='교육원소개'
+      ul.subnav :: own='' all='- 원장 인사말 - 연혁 - 직원소개 - 찾아오시는길'
+      li :: own='' all='- 원장 인사말'
+      a href=/m/about/01.php onclick= attrs={'target': '_self'} :: own='- 원장 인사말' all='- 원장 인사말'
+      li :: own='' all='- 연혁'
+      a href=/m/about/02.php onclick= attrs={'target': '_self'} :: own='- 연혁' all='- 연혁'
+      li :: own='' all='- 직원소개'
+      a href=/m/about/03.php onclick= attrs={'target': '_self'} :: own='- 직원소개' all='- 직원소개'
+      li :: own='' all='- 찾아오시는길'
+      a href=/m/about/04.php onclick= attrs={'target': '_self'} :: own='- 찾아오시는길' all='- 찾아오시는길'
 
-[LIST] div.comm_area > div.notice_area > ul.notice_li  items=5
-   li: li -> [12/04] 2026학년도 겨울학기 모집요강
-      a.lastest href=/m/comm/01.php?bbs_id=notice&doc_num=303 onclick= :: own='[12/04] 2026학년도 겨울학기 모집요강' all='[12/04] 2026학년도 겨울학기 모집요강'
-
-[LIST] section#company_wrap.clearfix > div.con_area > ul  items=4
-   li: li.small -> 수강신청하기 수강과목 안내 및 신청하기
-      a href=edu/01.php onclick= :: own='' all='수강신청하기 수강과목 안내 및 신청하기'
-      div.tit :: own='' all='수강신청하기 수강과목 안내 및 신청하기'
-      strong :: own='수강신청하기' all='수강신청하기'
-      span :: own='수강과목 안내 및 신청하기' all='수강과목 안내 및 신청하기'
-[DATES] sample: ['2024-04-11', '2024-04-11', '2024-04-11', '2023-12-27', '2023-12-27']
+[LIST] div#lnb_wrap > div.lnb_area > ul.ul_1st  items=13
+   li: li -> 교육원소개 원장 인사말 연혁 직원소개 찾아오시는길
+      a href=/m/about/01.php onclick= attrs={'target': '_self'} :: own='교육원소개  <i class="fas fa-angle-down"></i>' all='교육원소개'
+      ul.ul_2nd :: own='' all='원장 인사말 연혁 직원소개 찾아오시는길'
+      li :: own='' all='원장 인사말'
+      a href=/m/about/01.php onclick= attrs={'target': '_self'} :: own='원장 인사말' all='원장 인사말'
+      li :: own='' all='연혁'
+      a href=/m/about/02_03.php onclick= attrs={'target': '_self'} :: own='연혁' all='연혁'
+      li :: own='' all='직원소개'
+      a href=/m/about/03.php onclick= attrs={'target': '_self'} :: own='직원소개' all='직원소개'
+      li :: own='' all='찾아오시는길'
+      a href=/m/about/04.php onclick= attrs={'target': '_self'} :: own='찾아오시는길' all='찾아오시는길'
+[DATES] sample: []
 
 [ANCHORS] most common link paths
-   x5 div.notice_area > ul.notice_li > li > a.lastest  href=/m/comm/01.php?bbs_id=notice&doc_num=303  text='[12/04] 2026학년도 겨울학기 모집요강'
-      row? li :: '[12/04] 2026학년도 겨울학기 모집요강'
-   x4 div.con_area > ul > li.small > a  href=edu/01.php  text='수강신청하기 수강과목 안내 및 신청하기'
-      row? li.small :: '수강신청하기 수강과목 안내 및 신청하기'
    x1 div.top_link > ul > li > a  href=https://www.gndamoa.or.kr/ {'target': '_blank'} text='경상남도평생교육진흥원'
       row? li :: '경상남도평생교육진흥원'
-   x1 section#comm_wrap.clearfix > div.comm_area > div.cs_box > a  href=tel:0553203484  text='상담 및 문의 055-320-3484 FAX. 055-320-3531 평'
-      row? div.cs_box :: '상담 및 문의 055-320-3484 FAX. 055-320-3531 평일 : 09:00 ~ 17:00 토,일,공휴일 휴무'
 
-[LINKS] board candidates (10)
+[LINKS] board candidates (3)
    '- 공지사항' -> https://soc.inje.ac.kr/m/credit/03.php
    '- 공지사항' -> https://soc.inje.ac.kr/m/comm/01.php
    '- 강사님' -> https://soc.inje.ac.kr/m/mypage/01.php
-   '[12/04] 2026학년도 겨울학기 모집요강' -> https://soc.inje.ac.kr/m/comm/01.php?bbs_id=notice&doc_num=303
-   '[11/11] 2027년 산림치유지도사 평가(시험) 시' -> https://soc.inje.ac.kr/m/comm/01.php?bbs_id=notice&doc_num=302
-   '[08/25] [무료특강안내] 여름철 피부 케어 화장품' -> https://soc.inje.ac.kr/m/comm/01.php?bbs_id=notice&doc_num=299
-   '[08/18] [무료특강안내] AI 시대, 드론·액션캠' -> https://soc.inje.ac.kr/m/comm/01.php?bbs_id=notice&doc_num=296
-   '[08/14] 2026학년도 미래교육원 가을학기 모집요' -> https://soc.inje.ac.kr/m/comm/01.php?bbs_id=notice&doc_num=294
-   '수강생 모집요강 모집요강을 다운로드하여 보세요!' -> https://soc.inje.ac.kr/bbs/download.php?&bbs_id=ebook&page=&type=1&doc_num=1
-   '강좌제안하기 강사회원님 강좌제안 신청하기' -> https://soc.inje.ac.kr/m/propose/01.php
 ====================================================================================================
-URL: https://life.kaya.ac.kr
-status=200 final=https://life.kaya.ac.kr/ encoding=utf-8 bytes=25039
+URL: https://life.kaya.ac.kr/board/basic.do?bbsId=BBSMSTR_000000000462
+status=200 final=https://life.kaya.ac.kr/board/basic.do?bbsId=BBSMSTR_000000000462 encoding=utf-8 bytes=23921
 title: 가야대학교
 
-[LIST] div.tab_container > div#tab1.tab_content > ul.boardlist  items=3
-   li: li -> 장애인활동지원사 교육신청 상시모집 안내(1월 .. ※상시모집
-
-기간 : ~ 충원 완료 시점
-.. 2026-11-09
-      a href=javascript:moveDetail('BBSMSTR_000000000462','32435','1') onclick= :: own='' all='장애인활동지원사 교육신청 상시모집 안내(1월 .. ※상시모집\n\n기간 : ~ 충원 완료 시점'
-      p.tit :: own='장애인활동지원사 교육신청 상시모집 안내(1월 ..' all='장애인활동지원사 교육신청 상시모집 안내(1월 ..'
-      p.sub :: own='※상시모집\n\n기간 : ~ 충원 완료 시점\n..' all='※상시모집\n\n기간 : ~ 충원 완료 시점\n..'
-      span.date :: own='2026-11-09' all='2026-11-09'
-
-[LIST] div.tab_container > div#tab2.tab_content > ul.boardlist  items=3
-   li: li -> 2024년 생활비 줄이기 도움되는 유용한 사이.. 보험료 줄이기 - 보험료계산 보험사별 보험료 .. 2024-01-28
-      a href=javascript:moveDetail('BBSMSTR_000000000464','22080','1') onclick= :: own='' all='2024년 생활비 줄이기 도움되는 유용한 사이.. 보험료 줄이기 - 보험료계산 보험사별 보'
-      p.tit :: own='2024년 생활비 줄이기 도움되는 유용한 사이..' all='2024년 생활비 줄이기 도움되는 유용한 사이..'
-      p.sub :: own='보험료 줄이기 - 보험료계산 보험사별 보험료 ..' all='보험료 줄이기 - 보험료계산 보험사별 보험료 ..'
-      span.date :: own='2024-01-28' all='2024-01-28'
-[DATES] sample: ['2026-11-09', '2026-10-13', '2026-10-12', '2024-01-28', '2024-01-18']
+[TABLE] div > div.scroll1cont.t1-wrap > table.t1.tttac.ttvam  rows=11
+   row: tr -> th:번호 | th.ellipsis-layout:제목 | th:작성자 | th:작성일 | th:조회수
+   row: tr -> th:213 | td.ellipsis.txt_left:장애인활동지원사 교육신청 상시모집 안내(1월 수 | td:평생교육원 | td:2026-11-09 | td:213
+      th :: own='213' all='213'
+      td.ellipsis.txt_left :: own='' all='장애인활동지원사 교육신청 상시모집 안내(1월 수업)'
+      a href=javascript:moveDetail('BBSMSTR_000000000462','32435','1') onclick= :: own='장애인활동지원사 교육신청 상시모집 안내(1월 수업)' all='장애인활동지원사 교육신청 상시모집 안내(1월 수업)'
+      td :: own='평생교육원' all='평생교육원'
+      td :: own='2026-11-09' all='2026-11-09'
+      td :: own='213' all='213'
+[DATES] sample: ['2026-11-09', '2026-10-13', '2026-10-12', '2026-10-01', '2026-09-30']
 
 [ANCHORS] most common link paths
-   x3 div#tab1.tab_content > ul.boardlist > li > a  href=javascript:moveDetail('BBSMSTR_000000000462','32435','1') {'title': '장애인활동지원사 교육신청 상시모집 안내(1월 수업) 상세보기'} text='장애인활동지원사 교육신청 상시모집 안내(1월 .. ※상시모집\n\n기간 : '
-      row? li :: '장애인활동지원사 교육신청 상시모집 안내(1월 .. ※상시모집\n\n기간 : ~ 충원 완료 시점\n.. 2026-11-09'
-   x3 div#tab2.tab_content > ul.boardlist > li > a  href=javascript:moveDetail('BBSMSTR_000000000464','22080','1') {'title': '2024년 생활비 줄이기 도움되는 유용한 사이트 모음 상세보기'} text='2024년 생활비 줄이기 도움되는 유용한 사이.. 보험료 줄이기 - 보험'
-      row? li :: '2024년 생활비 줄이기 도움되는 유용한 사이.. 보험료 줄이기 - 보험료계산 보험사별 보험료 .. 2024-01-28'
-   x3 div.inner > ul.photolist > li > a  href=javascript:moveDetail('BBSMSTR_000000000463','32454','1') {'title': '장애인활동지원사 223차 표준과정 수료 상세보기'} text='장애인활동지원사 223차 표준과정 수료'
-      row? li :: '장애인활동지원사 223차 표준과정 수료'
-   x1 div.quick2 > ul.list2 > li > a  href=  text='장애인활동지원사 교육과정'
-      row? li :: '장애인활동지원사 교육과정'
+   x10 tbody > tr > td.ellipsis.txt_left > a  href=javascript:moveDetail('BBSMSTR_000000000462','32435','1') {'title': '장애인활동지원사 교육신청 상시모집 안내(1월 수업)'} text='장애인활동지원사 교육신청 상시모집 안내(1월 수업)'
+      row? tr :: '213 장애인활동지원사 교육신청 상시모집 안내(1월 수업) 평생교육원 2026-11-09 213'
 
 [LINKS] board candidates (2)
    '자유게시판' -> https://life.kaya.ac.kr/board/basic.do?bbsId=BBSMSTR_000000000464
    '공지사항' -> https://life.kaya.ac.kr/board/basic.do?bbsId=BBSMSTR_000000000462
+====================================================================================================
+URL: https://soc.inje.ac.kr/robots.txt
+status=200 final=http://html.gukbi.kr/404.html encoding=euc-kr bytes=2958
+title: 404 Not found Error
+[DATES] sample: []
+
+[RETRY without noise filter]
+[DATES] sample: []
+====================================================================================================
+URL: https://life.kaya.ac.kr/robots.txt
+status=404 final=https://life.kaya.ac.kr/robots.txt encoding=utf-8 bytes=806
+title: ERROR
+body (short):  <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd"> <html> <head> <meta http-equiv="Content-Type" content="text/html; charset=utf-8" > <meta http-equiv="content-language" content="ko"> <title>ERROR</title> </head> <body> <table width="100%" height="100%" border="0" cellpadding="0" cellspacing="0"> <tr> <td width="100%" height="100%" align="center" valign="middle" style="padding-top:150px;"><table border="0" cellspacing="0" cellpadding="0"> <tr> <td><span style="font-family:Tahoma; font-weight:bold; color:#000000; line-height:150%; width:440px

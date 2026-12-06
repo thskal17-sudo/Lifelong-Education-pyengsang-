@@ -1,0 +1,79 @@
+====================================================================================================
+URL: https://soc.inje.ac.kr/m/comm/01.php
+status=200 final=https://soc.inje.ac.kr/m/comm/01.php encoding=euc-kr bytes=25242
+title: 인제대학교 부설 미래교육원
+[DATES] sample: []
+
+[RETRY without noise filter]
+
+[LIST] div.navi_bg > div.nav > ul.subnav1  items=7
+   li: li.navi_set -> 교육원소개 - 원장 인사말 - 연혁 - 직원소개 - 찾아오시는길
+      div :: own='교육원소개' all='교육원소개'
+      ul.subnav :: own='' all='- 원장 인사말 - 연혁 - 직원소개 - 찾아오시는길'
+      li :: own='' all='- 원장 인사말'
+      a href=/m/about/01.php onclick= attrs={'target': '_self'} :: own='- 원장 인사말' all='- 원장 인사말'
+      li :: own='' all='- 연혁'
+      a href=/m/about/02.php onclick= attrs={'target': '_self'} :: own='- 연혁' all='- 연혁'
+      li :: own='' all='- 직원소개'
+      a href=/m/about/03.php onclick= attrs={'target': '_self'} :: own='- 직원소개' all='- 직원소개'
+      li :: own='' all='- 찾아오시는길'
+      a href=/m/about/04.php onclick= attrs={'target': '_self'} :: own='- 찾아오시는길' all='- 찾아오시는길'
+
+[LIST] div#lnb_wrap > div.lnb_area > ul.ul_1st  items=13
+   li: li -> 교육원소개 원장 인사말 연혁 직원소개 찾아오시는길
+      a href=/m/about/01.php onclick= attrs={'target': '_self'} :: own='교육원소개  <i class="fas fa-angle-down"></i>' all='교육원소개'
+      ul.ul_2nd :: own='' all='원장 인사말 연혁 직원소개 찾아오시는길'
+      li :: own='' all='원장 인사말'
+      a href=/m/about/01.php onclick= attrs={'target': '_self'} :: own='원장 인사말' all='원장 인사말'
+      li :: own='' all='연혁'
+      a href=/m/about/02_03.php onclick= attrs={'target': '_self'} :: own='연혁' all='연혁'
+      li :: own='' all='직원소개'
+      a href=/m/about/03.php onclick= attrs={'target': '_self'} :: own='직원소개' all='직원소개'
+      li :: own='' all='찾아오시는길'
+      a href=/m/about/04.php onclick= attrs={'target': '_self'} :: own='찾아오시는길' all='찾아오시는길'
+[DATES] sample: []
+
+[ANCHORS] most common link paths
+   x1 div.top_link > ul > li > a  href=https://www.gndamoa.or.kr/ {'target': '_blank'} text='경상남도평생교육진흥원'
+      row? li :: '경상남도평생교육진흥원'
+
+[LINKS] board candidates (3)
+   '- 공지사항' -> https://soc.inje.ac.kr/m/credit/03.php
+   '- 공지사항' -> https://soc.inje.ac.kr/m/comm/01.php
+   '- 강사님' -> https://soc.inje.ac.kr/m/mypage/01.php
+====================================================================================================
+URL: https://life.kaya.ac.kr/board/basic.do?bbsId=BBSMSTR_000000000462
+status=200 final=https://life.kaya.ac.kr/board/basic.do?bbsId=BBSMSTR_000000000462 encoding=utf-8 bytes=23921
+title: 가야대학교
+
+[TABLE] div > div.scroll1cont.t1-wrap > table.t1.tttac.ttvam  rows=11
+   row: tr -> th:번호 | th.ellipsis-layout:제목 | th:작성자 | th:작성일 | th:조회수
+   row: tr -> th:213 | td.ellipsis.txt_left:장애인활동지원사 교육신청 상시모집 안내(1월 수 | td:평생교육원 | td:2026-11-09 | td:213
+      th :: own='213' all='213'
+      td.ellipsis.txt_left :: own='' all='장애인활동지원사 교육신청 상시모집 안내(1월 수업)'
+      a href=javascript:moveDetail('BBSMSTR_000000000462','32435','1') onclick= :: own='장애인활동지원사 교육신청 상시모집 안내(1월 수업)' all='장애인활동지원사 교육신청 상시모집 안내(1월 수업)'
+      td :: own='평생교육원' all='평생교육원'
+      td :: own='2026-11-09' all='2026-11-09'
+      td :: own='213' all='213'
+[DATES] sample: ['2026-11-09', '2026-10-13', '2026-10-12', '2026-10-01', '2026-09-30']
+
+[ANCHORS] most common link paths
+   x10 tbody > tr > td.ellipsis.txt_left > a  href=javascript:moveDetail('BBSMSTR_000000000462','32435','1') {'title': '장애인활동지원사 교육신청 상시모집 안내(1월 수업)'} text='장애인활동지원사 교육신청 상시모집 안내(1월 수업)'
+      row? tr :: '213 장애인활동지원사 교육신청 상시모집 안내(1월 수업) 평생교육원 2026-11-09 213'
+
+[LINKS] board candidates (2)
+   '자유게시판' -> https://life.kaya.ac.kr/board/basic.do?bbsId=BBSMSTR_000000000464
+   '공지사항' -> https://life.kaya.ac.kr/board/basic.do?bbsId=BBSMSTR_000000000462
+====================================================================================================
+URL: https://soc.inje.ac.kr/robots.txt
+status=200 final=http://html.gukbi.kr/404.html encoding=euc-kr bytes=2958
+title: 404 Not found Error
+[DATES] sample: []
+
+[RETRY without noise filter]
+[DATES] sample: []
+====================================================================================================
+URL: https://life.kaya.ac.kr/robots.txt
+status=404 final=https://life.kaya.ac.kr/robots.txt encoding=utf-8 bytes=806
+title: ERROR
+body (short):  <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd"> <html> <head> <meta http-equiv="Content-Type" content="text/html; charset=utf-8" > <meta http-equiv="content-language" content="ko"> <title>ERROR</title> </head> <body> <table width="100%" height="100%" border="0" cellpadding="0" cellspacing="0"> <tr> <td width="100%" height="100%" align="center" valign="middle" style="padding-top:150px;"><table border="0" cellspacing="0" cellpadding="0"> <tr> <td><span style="font-family:Tahoma; font-weight:bold; color:#000000; line-height:150%; width:440px
