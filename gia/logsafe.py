@@ -9,7 +9,7 @@ from __future__ import annotations
 import logging
 import os
 import re
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit
 
 # 호스트는 남겨 둬야 어느 경로로 나갔는지 로그에서 확인할 수 있으므로 사용자 정보만 가린다
 _URL_USERINFO = re.compile(r"(?i)\b([a-z][a-z0-9+.-]*://)[^/\s:@]+:[^/\s@]+@")
@@ -23,7 +23,19 @@ def redact(text: str) -> str:
         if len(v) >= 8:
             for form in {v, quote(v, safe=""), quote(v)}:
                 text = text.replace(form, "***")
+    # 중계 서버의 주소(IP·포트)도 가린다. 사이트가 응답하지 않으면 requests·httpx 가
+    # "HTTPConnectionPool(host='중계IP', port=중계포트)" 처럼 중계 주소만 따로 적는다
+    # (2026-12-06 경성대 probe 출력에 그대로 실렸다)
+    for name in SECRET_ENVS:
+        host = urlsplit(_with_scheme(os.environ.get(name) or "")).hostname
+        if host and len(host) >= 4:
+            text = text.replace(host, "***")
     return text
+
+
+def _with_scheme(v: str) -> str:
+    v = v.strip()
+    return v if "://" in v else f"http://{v}"
 
 
 class RedactFilter(logging.Filter):

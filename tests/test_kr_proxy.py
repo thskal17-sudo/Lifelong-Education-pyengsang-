@@ -88,3 +88,10 @@ def test_proxy_url_redacted_in_logs(monkeypatch):
     monkeypatch.setenv("KR_PROXY_URL", PROXY)
     out = redact(f"오류: {PROXY} 연결 실패")
     assert "verylongpassword123" not in out and "myid" not in out
+
+
+def test_proxy_host_redacted_when_printed_alone(monkeypatch):
+    """사이트가 응답하지 않으면 오류 문구에 중계 주소가 아이디 없이 host·port 로만 찍힌다 (2026-12-06 경성대)."""
+    monkeypatch.setenv("KR_PROXY_URL", PROXY)
+    out = redact("HTTPConnectionPool(host='1.2.3.4', port=8888): Read timed out.")
+    assert "1.2.3.4" not in out
