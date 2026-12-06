@@ -560,7 +560,8 @@ sources:
       # 본교 공지사항이라 장학·행사·공모전 글이 하루에도 여러 건 올라온다. 강사를 뽑는 글만
       keywords: [강사, 교강사, 초빙, 강좌 개설, 위촉]
       paging: { max_pages: 1 }
-      detail: { fetch: true, body_selector: td.bdvEdit }
+      # 울산대(td.bdvEdit)와 같은 CMS 지만 본문 칸은 div.bdvTxt 다 (2026-12-06 probe)
+      detail: { fetch: true, body_selector: div.bdvTxt }
     notes: >-
       평생교육원(ps.pknu.ac.kr)은 러너에서 여전히 연결이 끊기지만(2026-12-06 probe: RemoteDisconnected),
       강사 채용 공고가 올라오는 본교 공지사항(www.pknu.ac.kr/main/163)은 열린다(200, table.brdList,
