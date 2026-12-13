@@ -262,8 +262,9 @@ sources:
       # 화면의 /m/comm/01.php 는 이 게시판을 끼워 넣기만 한다 — 실제 목록은 /bbs/list.php
       list_url: https://soc.inje.ac.kr/bbs/list.php?bbs_id=notice&page={page}
       encoding: euc-kr
-      row_selector: form tr
-      title_selector: a.bbs[href*="view.php"]
+      # 표 안에 <form> 이 잘못 들어간 HTML 이라 파서마다 행 묶음이 다르다. 행은 넓게 잡고 상세 링크로 가린다
+      row_selector: tr
+      title_selector: a[href*="view.php"]
       date_selector: td:nth-last-child(2)
       keywords: [강사, 교강사, 강좌 개설, 강좌 제안, 강좌제안, 지도사, 지도자, 위촉]
       paging: { max_pages: 1 }
