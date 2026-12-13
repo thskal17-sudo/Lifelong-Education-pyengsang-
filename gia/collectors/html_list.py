@@ -110,7 +110,8 @@ def parse_list_html(html: str, page_url: str, a: dict, cfg, since: date) -> tupl
         org = None
         if a.get("org_selector"):
             on = row.css_first(a["org_selector"])
-            org = on.text(strip=True) if on is not None else None
+            # 해시태그로 기관명을 다는 목록(아트누리 '#부산문화재단')은 '#' 을 떼고 쓴다
+            org = (on.text(strip=True).lstrip("#").strip() or None) if on is not None else None
         if org is None and cfg.org_type.value != "portal":
             org = a.get("org_name") or cfg.name  # adapter.org_name: 게시판 이름 대신 쓸 기관명
         if not matches_keywords(title, a.get("keywords")):
@@ -178,8 +179,11 @@ class HtmlListAdapter(SourceAdapter):
         for page in range(1, max_pages + 1):
             url = list_url.replace("{page}", str(page))
             r = self.http.get(url)
-            listings, oldest = parse_list_html(decode_html(r, a.get("encoding")), url, a, self.cfg, since)
-            if not listings and oldest is None:
+            html = decode_html(r, a.get("encoding"))
+            listings, oldest = parse_list_html(html, url, a, self.cfg, since)
+            # 빈 쪽이면 멈춘다. 다만 행은 있는데 키워드로 다 걸러진 쪽은 빈 쪽이 아니다 —
+            # 게시일이 없는 전국 목록(아트누리)은 강사 글이 몇 쪽에 한 건이라 첫 쪽에서 멈추면 못 찾는다
+            if not listings and oldest is None and not HTMLParser(html).css_first(a["row_selector"]):
                 break
             out.extend(listings)
             if "{page}" not in list_url or (oldest and oldest < since):
