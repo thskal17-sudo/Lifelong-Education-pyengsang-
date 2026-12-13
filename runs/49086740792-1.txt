@@ -1,0 +1,17 @@
+24:  default_days: 400
+::group::probe inje_lifelong
+INFO gia.http: [http] 나가는 경로: 한국 사이트(.kr)는 국내 중계(KR_PROXY_URL), 나머지는 러너 IP 직접
+INFO httpx: HTTP Request: GET https://soc.inje.ac.kr/robots.txt "HTTP/1.1 302 Found"
+INFO httpx: HTTP Request: GET http://html.gukbi.kr/404.html "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: GET https://soc.inje.ac.kr/bbs/list.php?bbs_id=notice&page=1 "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: GET https://soc.inje.ac.kr/bbs/view.php?&bbs_id=notice&page=1&doc_num=303 "HTTP/1.1 200 OK"
+[probe] keywords 무시: 목록 전부 표시
+[probe] 인제대학교 미래교육원 공지사항: 목록 15건
+  - ????-??-?? | 인제대학교 미래교육원 | 2026학년도 겨울학기 모집요강 | https://soc.inje.ac.kr/bbs/view.php?&bbs_id=notice&page=1&doc_num=303
+  - 2026-12-04 | 인제대학교 미래교육원 | 2026학년도 겨울학기 모집요강 | https://soc.inje.ac.kr/bbs/view.php?&bbs_id=notice&page=1&doc_num=303
+  - 2026-11-11 | 인제대학교 미래교육원 | 2027년 산림치유지도사 평가(시험) 시행 공고 안내 | https://soc.inje.ac.kr/bbs/view.php?&bbs_id=notice&page=1&doc_num=302
+  - 2026-04-14 | 인제대학교 미래교육원 | 국민내일배움카드 발급신청 방법 안내 | https://soc.inje.ac.kr/bbs/view.php?&bbs_id=notice&page=1&doc_num=279
+  - 2026-08-25 | 인제대학교 미래교육원 | [무료특강안내] 여름철 피부 케어 화장품 만들기(김해글로컬시민대학 프로그램) | https://soc.inje.ac.kr/bbs/view.php?&bbs_id=notice&page=1&doc_num=299
+[detail] 본문 1387자 · 마감 2027-09-22 14:00:00+09:00 (fixed, '9/22 14:00') · 점수 55 ['+25 본문 핵심어(지도사)', '+20 채용어(모집)', '+10 강의어(강좌)'] · 분야 it_digital
+[posting] 포함: 2026학년도 겨울학기 모집요강
+::endgroup::
