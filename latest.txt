@@ -1,17 +1,26 @@
-24:  default_days: 400
-::group::probe inje_lifelong
-INFO gia.http: [http] 나가는 경로: 한국 사이트(.kr)는 국내 중계(KR_PROXY_URL), 나머지는 러너 IP 직접
-INFO httpx: HTTP Request: GET https://soc.inje.ac.kr/robots.txt "HTTP/1.1 302 Found"
-INFO httpx: HTTP Request: GET http://html.gukbi.kr/404.html "HTTP/1.1 200 OK"
-INFO httpx: HTTP Request: GET https://soc.inje.ac.kr/bbs/list.php?bbs_id=notice&page=1 "HTTP/1.1 200 OK"
-INFO httpx: HTTP Request: GET https://soc.inje.ac.kr/bbs/view.php?&bbs_id=notice&page=1&doc_num=303 "HTTP/1.1 200 OK"
-[probe] keywords 무시: 목록 전부 표시
-[probe] 인제대학교 미래교육원 공지사항: 목록 15건
-  - ????-??-?? | 인제대학교 미래교육원 | 2026학년도 겨울학기 모집요강 | https://soc.inje.ac.kr/bbs/view.php?&bbs_id=notice&page=1&doc_num=303
-  - 2026-12-04 | 인제대학교 미래교육원 | 2026학년도 겨울학기 모집요강 | https://soc.inje.ac.kr/bbs/view.php?&bbs_id=notice&page=1&doc_num=303
-  - 2026-11-11 | 인제대학교 미래교육원 | 2027년 산림치유지도사 평가(시험) 시행 공고 안내 | https://soc.inje.ac.kr/bbs/view.php?&bbs_id=notice&page=1&doc_num=302
-  - 2026-04-14 | 인제대학교 미래교육원 | 국민내일배움카드 발급신청 방법 안내 | https://soc.inje.ac.kr/bbs/view.php?&bbs_id=notice&page=1&doc_num=279
-  - 2026-08-25 | 인제대학교 미래교육원 | [무료특강안내] 여름철 피부 케어 화장품 만들기(김해글로컬시민대학 프로그램) | https://soc.inje.ac.kr/bbs/view.php?&bbs_id=notice&page=1&doc_num=299
-[detail] 본문 1387자 · 마감 2027-09-22 14:00:00+09:00 (fixed, '9/22 14:00') · 점수 55 ['+25 본문 핵심어(지도사)', '+20 채용어(모집)', '+10 강의어(강좌)'] · 분야 it_digital
-[posting] 포함: 2026학년도 겨울학기 모집요강
-::endgroup::
+====================================================================================================
+URL: https://soc.inje.ac.kr/bbs/view.php?&bbs_id=notice&page=1&doc_num=303
+status=200 final=https://soc.inje.ac.kr/bbs/view.php?&bbs_id=notice&page=1&doc_num=303 encoding=euc-kr bytes=29130
+title: 인제대학교 평생교육원 > 공지사항 > 2026학년도 겨울학기 모집요강
+
+[BODY candidates]
+   table > tr > td  textlen=1121 :: '번호 제목 작성자 작성일 조회 127 2026학년도 겨울학기 모집요강 관리자 2026-12-04 258 2027년 산림치유지도사 평가(시험) 시'
+   table > tr > td  textlen=147 :: '2026학년도 겨울학기 모집요강 관리자 Date : 2026-12-04 09:Dec:th | hit : 257 다운로드 #1 20261204.j'
+
+[ATTACH candidates]
+   tr > td > a.bbs href=./download.php?&bbs_id=notice&page=1&type=1&doc_num=303 onclick= text='20261204.jpg      ( \n      293 KB      )'
+[DATES] sample: ['2026-12-04', '2026-12-04', '2026-11-11', '2026-04-14', '2023-02-14', '2021-08-25', '2026-08-25', '2026-08-18']
+====================================================================================================
+URL: https://life.kaya.ac.kr/board/detail.do?bbsId=BBSMSTR_000000000462&nttId=32435
+status=200 final=https://life.kaya.ac.kr/board/detail.do?bbsId=BBSMSTR_000000000462&nttId=32435 encoding=utf-8 bytes=19052
+title: 가야대학교
+
+[BODY candidates]
+   div#subcontent.board > div.inner > div.boardW  textlen=452 :: '장애인활동지원사 교육신청 상시모집 안내(1월 수업) 작성자 평생교육원 작성일 2026-11-09 조회수 260 ※상시모집 기간 : ~ 충원 완료'
+   tbody > tr.cont > td  textlen=322 :: '※상시모집 기간 : ~ 충원 완료 시점 장 소 : 김해 가야대학교 분성관 2번 건물 1층(2105호-1) 평생교육원으로 직접 방문 시 간 : 오'
+   div#container  textlen=508 :: '게시판 게시판 자유게시판 공지사항 자료실 포토갤러리 보수교육 Q&A 자주하는질문 홈 게시판 공지사항 장애인활동지원사 교육신청 상시모집 안내(1월'
+   div#container > div#subcontent.board > div.inner  textlen=463 :: '홈 게시판 공지사항 장애인활동지원사 교육신청 상시모집 안내(1월 수업) 작성자 평생교육원 작성일 2026-11-09 조회수 260 ※상시모집 기'
+   div#container > div#subcontent.board  textlen=463 :: '홈 게시판 공지사항 장애인활동지원사 교육신청 상시모집 안내(1월 수업) 작성자 평생교육원 작성일 2026-11-09 조회수 260 ※상시모집 기'
+
+[ATTACH candidates]
+[DATES] sample: ['2026-11-09', '2027.01.04', '2027.01.07', '2027.01.11', '2027.01.15', '2027.01.18', '2027.01.21']
