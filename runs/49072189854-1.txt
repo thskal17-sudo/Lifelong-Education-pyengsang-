@@ -1,0 +1,109 @@
+====================================================================================================
+URL: https://artnuri.or.kr/
+status=200 final=https://artnuri.or.kr/ encoding=UTF-8 bytes=229465
+title: 아트누리
+
+[LIST] div.bottom > div.box-list-wrap.active > ul.box-list  items=15
+   li: li -> 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N 공간·시설 D - 7 ~ 2026-12-20
+      a href=javascript:void(0); onclick=goView('NOWON_NOTICE_20261210045206001','노원문화재단','001'); :: own='' all='2027년 노원문화재단 문화시설 상반기 정기대관 공고 N 공간·시설 D - 7 ~ 2026'
+      strong.list-tit :: own='2027년 노원문화재단 문화시설 상반기 정기대관 공고 N' all='2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+      p.cate-wrap :: own='' all='공간·시설'
+      span.cate :: own='공간·시설' all='공간·시설'
+      span.due :: own='D - 7' all='D - 7'
+      span.date :: own='~ 2026-12-20' all='~ 2026-12-20'
+
+[LIST] div.bottom > div.box-list-wrap > ul.box-list  items=15
+   li: li -> 2027년 서울문화재단-홍콩 WestK 예술가 레지던시 교류사업 참여예술가 공모 창작지원 국제 D - 8 ~ 2026-12-21
+      a href=javascript:void(0); onclick=goView('SFAC_NOTICE_20261210045013001','서울문화재단','001'); :: own='' all='2027년 서울문화재단-홍콩 WestK 예술가 레지던시 교류사업 참여예술가 공모 창작지원 '
+      strong.list-tit :: own='2027년 서울문화재단-홍콩 WestK 예술가 레지던시 교류사업 참여예술' all='2027년 서울문화재단-홍콩 WestK 예술가 레지던시 교류사업 참여예술가 공모'
+      p.cate-wrap :: own='' all='창작지원 국제'
+      span.cate :: own='창작지원' all='창작지원'
+      span.cate :: own='국제' all='국제'
+      span.due :: own='D - 8' all='D - 8'
+      span.date :: own='~ 2026-12-21' all='~ 2026-12-21'
+
+[LIST] div.bottom > div.box-list-wrap > ul.box-list  items=15
+   li: li -> 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N 공간·시설 D - 7 ~ 2026-12-20
+      a href=javascript:void(0); onclick=goView('NOWON_NOTICE_20261210045206001','노원문화재단','001'); :: own='' all='2027년 노원문화재단 문화시설 상반기 정기대관 공고 N 공간·시설 D - 7 ~ 2026'
+      strong.list-tit :: own='2027년 노원문화재단 문화시설 상반기 정기대관 공고 N' all='2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+      p.cate-wrap :: own='' all='공간·시설'
+      span.cate :: own='공간·시설' all='공간·시설'
+      span.due :: own='D - 7' all='D - 7'
+      span.date :: own='~ 2026-12-20' all='~ 2026-12-20'
+
+[LIST] div.bottom > div.box-list-wrap > ul.box-list  items=7
+   li: li -> 2026 문화예술교육 예술가랑 워크숍 참여자 모집 예술교육 행사·참여 D - 8 ~ 2026-12-21
+      a href=javascript:void(0); onclick=goView('S66567','화성시문화재단','001'); :: own='' all='2026 문화예술교육 예술가랑 워크숍 참여자 모집 예술교육 행사·참여 D - 8 ~ 202'
+      strong.list-tit :: own='2026 문화예술교육 예술가랑 워크숍 참여자 모집' all='2026 문화예술교육 예술가랑 워크숍 참여자 모집'
+      p.cate-wrap :: own='' all='예술교육 행사·참여'
+      span.cate :: own='예술교육' all='예술교육'
+      span.cate :: own='행사·참여' all='행사·참여'
+      span.due :: own='D - 8' all='D - 8'
+      span.date :: own='~ 2026-12-21' all='~ 2026-12-21'
+
+[LIST] div.bottom > div.box-list-wrap > ul.box-list  items=15
+   li: li -> 2026년 예술인 PR 소개 책자 『예술로 자브로』 발간 안내 행사·참여 D - 18 ~ 2026-12-31
+      a href=javascript:void(0); onclick=goView('SFAC_NOTICE_20261210045011001','서울문화재단','001'); :: own='' all='2026년 예술인 PR 소개 책자 『예술로 자브로』 발간 안내 행사·참여 D - 18 ~ '
+      strong.list-tit :: own='2026년 예술인 PR 소개 책자 『예술로 자브로』 발간 안내' all='2026년 예술인 PR 소개 책자 『예술로 자브로』 발간 안내'
+      p.cate-wrap :: own='' all='행사·참여'
+      span.cate :: own='행사·참여' all='행사·참여'
+      span.due :: own='D - 18' all='D - 18'
+      span.date :: own='~ 2026-12-31' all='~ 2026-12-31'
+
+[LIST] div.bottom > div.box-list-wrap > ul.box-list  items=10
+   li: li -> 2026년 제주예술인 도외 예술활동 교통비 지원사업 6차 공모 안내 복지·생활 D - 2 ~ 2026-12-15
+      a href=javascript:void(0); onclick=goView('JFAC_NOTICE_20261209045456001','제주문화예술재단','001'); :: own='' all='2026년 제주예술인 도외 예술활동 교통비 지원사업 6차 공모 안내 복지·생활 D - 2 '
+      strong.list-tit :: own='2026년 제주예술인 도외 예술활동 교통비 지원사업 6차 공모 안내' all='2026년 제주예술인 도외 예술활동 교통비 지원사업 6차 공모 안내'
+      p.cate-wrap :: own='' all='복지·생활'
+      span.cate :: own='복지·생활' all='복지·생활'
+      span.due :: own='D - 2' all='D - 2'
+      span.date :: own='~ 2026-12-15' all='~ 2026-12-15'
+
+[LIST] div.bottom > div.box-list-wrap > ul.box-list  items=9
+   li: li -> 2027년 한국전통문화체험관 다례 강사풀 모집 공고 인력 D - 10 ~ 2026-12-23
+      a href=javascript:void(0); onclick=goView('S66565','수성문화재단','001'); :: own='' all='2027년 한국전통문화체험관 다례 강사풀 모집 공고 인력 D - 10 ~ 2026-12-2'
+      strong.list-tit :: own='2027년 한국전통문화체험관 다례 강사풀 모집 공고' all='2027년 한국전통문화체험관 다례 강사풀 모집 공고'
+      p.cate-wrap :: own='' all='인력'
+      span.cate :: own='인력' all='인력'
+      span.due :: own='D - 10' all='D - 10'
+      span.date :: own='~ 2026-12-23' all='~ 2026-12-23'
+
+[LIST] div.bottom > div.box-list-wrap > ul.box-list  items=13
+   li: li -> 2026년 춘천시공연예술창업지원센터 4기 입주기업 모집 창작 교육 공간시설 기타 D - 9 ~ 2026-12-22
+      a href=javascript:void(0); onclick=goView('2612030001','춘천시공연예술창업지원센터','002'); :: own='' all='2026년 춘천시공연예술창업지원센터 4기 입주기업 모집 창작 교육 공간시설 기타 D - 9'
+      strong.list-tit :: own='2026년 춘천시공연예술창업지원센터 4기 입주기업 모집' all='2026년 춘천시공연예술창업지원센터 4기 입주기업 모집'
+      p.cate-wrap :: own='' all='창작 교육 공간시설 기타'
+      span.cate :: own='창작' all='창작'
+      span.cate :: own='교육' all='교육'
+      span.cate :: own='공간시설' all='공간시설'
+      span.cate :: own='기타' all='기타'
+      span.due :: own='D - 9' all='D - 9'
+      span.date :: own='~ 2026-12-22' all='~ 2026-12-22'
+[DATES] sample: ['2026-10-22', '2026-08-03', '2026-04-13', '2025-02-04', '2025-01-24']
+
+[ANCHORS] most common link paths
+   x86 div.box-list-wrap > ul.box-list > li > a  href=javascript:void(0); {'onclick': "goView('SFAC_NOTICE_20261210045013001','"} text='2027년 서울문화재단-홍콩 WestK 예술가 레지던시 교류사업 참여예술'
+      row? li :: '2027년 서울문화재단-홍콩 WestK 예술가 레지던시 교류사업 참여예술가 공모 창작지원 국제 D - 8 ~ 2026-12-21'
+   x15 div.box-list-wrap.active > ul.box-list > li > a  href=javascript:void(0); {'onclick': "goView('NOWON_NOTICE_20261210045206001',"} text='2027년 노원문화재단 문화시설 상반기 정기대관 공고 N 공간·시설 D '
+      row? li :: '2027년 노원문화재단 문화시설 상반기 정기대관 공고 N 공간·시설 D - 7 ~ 2026-12-20'
+   x1 div#chk_nuri.chkNuriAddrBnr > div.inner > p > a  href=https://uiux.egovframe.go.kr/search.do?query=artnuri.or.kr {'target': '_blank', 'title': '새창 열림'} text='운영중인 공식 누리집보기'
+      row? div.inner :: '공식 누리집 주소 확인하기 go.kr 주소를 사용하는 누리집은 대한민국 정부기관이 관리하는 누리집입니다. 이 밖에 or.kr 또는 .kr등 다른 도메인 주소를 사용하고 있다면 아래 URL에서 도메인 주소를 확인해 보'
+
+[LINKS] board candidates (12)
+   '알림마당' -> https://artnuri.or.kr/bbs/list.do?key=2301170008
+   '행사소식' -> https://artnuri.or.kr/bbs/list.do?key=2409090002
+   '공고등록신청' -> https://artnuri.or.kr/pbanc/aply/list.do?key=2409110001
+   '' -> https://artnuri.or.kr/crawler/info/view.do?crawlerPageIndex=1&noticePageIndex=1&key=2301170002&docid=CRL3633&source=%ED%
+   '' -> https://artnuri.or.kr/crawler/info/view.do?crawlerPageIndex=1&noticePageIndex=1&key=2301170002&docid=2611190001&source=%
+   '알림톡 발송 변경안내 2026-08-03' -> https://artnuri.or.kr/bbs/view.do?pstSn=2608030001&key=2301170008
+   '전국 문화재단·유관기관 사칭 피해 주의 공지 게시글 안' -> https://artnuri.or.kr/bbs/view.do?pstSn=2604130001&key=2301170008
+   '아트누리 메인배너·행사소식·추천자료 게시요청 방법 안내' -> https://artnuri.or.kr/bbs/view.do?pstSn=2502040001&key=2301170008
+   '알림신청하기' -> https://artnuri.or.kr/user/mypage.do?key=2301170013
+   '' -> https://www.gjcf.or.kr/cf/news/notice.do
+   '' -> https://www.gcf.or.kr/main/pst/list.do?pst_id=recruit&pst_se=A
+   '' -> https://www.idfac.or.kr/bbs/board.php?bo_table=notice
+====================================================================================================
+URL: https://artnuri.or.kr/robots.txt
+status=404 final=https://artnuri.or.kr/robots.txt encoding=utf-8 bytes=922
+title: 요청하신 페이지를 찾을 수 없습니다.
+body (short):  <!DOCTYPE html> <html lang="ko"> <head> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <meta http-equiv="Content-Type" content="text/html; charset=utf-8"> <meta name="format-detection" content="telephone=no,email=no,address=no"> <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1, maximum-scale=1"> <meta name="author" content=""> <meta name="Keywords" content=""> <meta name="description" content=""> <meta name="copyright" content=""> <title>요청하신 페이지를 찾을 수 없습니다.</title> <script src="/resource/cmm/js/jquery-3.5.1.min.js"></script> <script> var msg = ""; v
