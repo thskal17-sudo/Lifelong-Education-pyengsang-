@@ -250,32 +250,53 @@ sources:
       공지사항(2026-09-22 러너 구조 검증). robots.txt 전면 차단(채용공고 항목 참조)이라 비활성. 수강생 모집이 대부분이라 keywords 로 강사 관련만.
 
   - id: inje_lifelong
-    name: 인제대학교 평생교육원
+    name: 인제대학교 미래교육원 공지사항
     org_type: university
     tier: 3
-    enabled: false
+    enabled: true
     homepage: https://soc.inje.ac.kr
     region_hint: [경남, 김해]
     adapter:
       type: html_list
-      list_url: TODO
+      org_name: 인제대학교 미래교육원
+      # 화면의 /m/comm/01.php 는 이 게시판을 끼워 넣기만 한다 — 실제 목록은 /bbs/list.php
+      list_url: https://soc.inje.ac.kr/bbs/list.php?bbs_id=notice&page={page}
+      encoding: euc-kr
+      row_selector: form tr
+      title_selector: a.bbs[href*="view.php"]
+      date_selector: td:nth-last-child(2)
+      keywords: [강사, 교강사, 강좌 개설, 강좌 제안, 강좌제안, 지도사, 지도자, 위촉]
+      paging: { max_pages: 1 }
+      detail: { fetch: true }
     notes: >-
-      soc.inje.ac.kr 은 GitHub 러너에서 http/https 모두 403 Forbidden(2026-09-22, 2회). 국내 IP 또는 로컬 probe 로 재확인 필요. 대신 본교 모집/채용공지(inje_recruit)로 대체.
-      2026-09-23 3회차도 동일한 403(198 bytes Apache 기본 페이지) — 러너 재실행으로는 풀리지 않는다.
+      해외(러너) IP 는 403 이지만 국내 중계로는 열린다(2026-12-06). 공지 목록은 /bbs/list.php?bbs_id=notice
+      (euc-kr, 20건씩, 상세 ./view.php?&bbs_id=notice&doc_num=N). 겨울학기 모집요강 같은 수강생 안내가 대부분이라
+      keywords 로 강사 관련만 거른다. 강사는 '강좌제안하기'(/m/propose/01.php) 신청서로도 받는다(상시 양식, 게시판 아님).
 
   - id: kaya_lifelong
-    name: 가야대학교 평생교육원
+    name: 가야대학교 평생교육원 공지사항
     org_type: university
     tier: 3
-    enabled: false
+    enabled: true
     homepage: https://life.kaya.ac.kr
     region_hint: [경남, 김해]
     adapter:
       type: html_list
-      list_url: TODO
+      org_name: 가야대학교 평생교육원
+      list_url: https://life.kaya.ac.kr/board/basic.do?bbsId=BBSMSTR_000000000462&pageIndex={page}
+      row_selector: table.t1 tbody tr
+      title_selector: td.ellipsis a
+      # 제목 링크가 javascript:moveDetail('게시판','글번호','쪽') 이다. 상세는 detail.do 로 GET 이 된다
+      link_attr: href
+      link_regex: "moveDetail\\('([^']+)','([^']+)'"
+      link_url_template: "https://life.kaya.ac.kr/board/detail.do?bbsId={1}&nttId={2}"
+      date_selector: td:nth-child(4)
+      keywords: [강사, 교강사, 강좌 개설, 강좌 제안, 지도사, 지도자, 위촉]
+      paging: { max_pages: 1 }
+      detail: { fetch: true }
     notes: >-
-      life.kaya.ac.kr·www.kaya.ac.kr 모두 GitHub 러너에서 연결 끊김/시간초과(2026-09-22, 2회) → 지자체와 같은 러너 IP 차단으로 판단. 국내 IP 필요.
-      2026-09-23 3회차도 같은 연결 끊김(RemoteDisconnected) — 러너 재실행으로는 풀리지 않는다.
+      해외(러너) IP 는 연결이 끊기지만 국내 중계로는 열린다(2026-12-06). 공지사항 table.t1, 5열(번호·제목·작성자·
+      작성일·조회), 작성일 'YYYY-MM-DD'. 장애인활동지원사 교육 같은 수강생 모집이 대부분이라 keywords 로 거른다.
 
   - id: gimhae_college_lifelong
     name: 김해대학교 채용/입찰
