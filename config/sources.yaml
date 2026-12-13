@@ -268,7 +268,9 @@ sources:
       date_selector: td:nth-last-child(2)
       keywords: [강사, 교강사, 강좌 개설, 강좌 제안, 강좌제안, 지도사, 지도자, 위촉]
       paging: { max_pages: 1 }
-      detail: { fetch: true }
+      # 상세(view.php) 위쪽에 목록이 통째로 다시 붙고 본문은 이미지 한 장인 경우가 많다. 페이지를 읽으면
+      # 목록·메뉴의 날짜('9/22 14:00')가 마감으로 잡혀서 상세는 읽지 않는다 — 제목·게시일만 받는다
+      detail: { fetch: false }
     notes: >-
       해외(러너) IP 는 403 이지만 국내 중계로는 열린다(2026-12-06). 공지 목록은 /bbs/list.php?bbs_id=notice
       (euc-kr, 20건씩, 상세 ./view.php?&bbs_id=notice&doc_num=N). 겨울학기 모집요강 같은 수강생 안내가 대부분이라
@@ -294,7 +296,7 @@ sources:
       date_selector: td:nth-child(4)
       keywords: [강사, 교강사, 강좌 개설, 강좌 제안, 지도사, 지도자, 위촉]
       paging: { max_pages: 1 }
-      detail: { fetch: true }
+      detail: { fetch: true, body_selector: tr.cont td }
     notes: >-
       해외(러너) IP 는 연결이 끊기지만 국내 중계로는 열린다(2026-12-06). 공지사항 table.t1, 5열(번호·제목·작성자·
       작성일·조회), 작성일 'YYYY-MM-DD'. 장애인활동지원사 교육 같은 수강생 모집이 대부분이라 keywords 로 거른다.
