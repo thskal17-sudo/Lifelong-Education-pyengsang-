@@ -1,0 +1,16 @@
+====================================================================================================
+URL: https://artnuri.or.kr/crawler/info/view.do?key=2301170002&docid=S66565&source=수성문화재단&seNo=001
+status=200 final=https://artnuri.or.kr/crawler/info/view.do?key=2301170002&docid=S66565&source=%EC%88%98%EC%84%B1%EB%AC%B8%ED%99%94%EC%9E%AC%EB%8B%A8&seNo=001 encoding=UTF-8 bytes=57218
+title: 지원사업 찾기 | 아트누리
+
+[BODY candidates]
+   div.sub-inner-padding > div.con-body > div.inner  textlen=307 :: '2026-12-09 ~ 2026-12-23 스크랩 2027년 한국전통문화체험관 다례 강사풀 모집 공고 304 주관기관 지원대상 개인 지역 대구 '
+   form#frm > div.supt-con > div.supt-det  textlen=302 :: '2026-12-09 ~ 2026-12-23 스크랩 2027년 한국전통문화체험관 다례 강사풀 모집 공고 304 주관기관 지원대상 개인 지역 대구 '
+   div.left > div#chk_nuri.chkNuriAddrBnr > div.inner  textlen=137 :: '공식 누리집 주소 확인하기 go.kr 주소를 사용하는 누리집은 대한민국 정부기관이 관리하는 누리집입니다. 이 밖에 or.kr 또는 .kr등 다른'
+   div#chk_nuri.chkNuriAddrBnr > div.inner > p  textlen=122 :: 'go.kr 주소를 사용하는 누리집은 대한민국 정부기관이 관리하는 누리집입니다. 이 밖에 or.kr 또는 .kr등 다른 도메인 주소를 사용하고 있'
+   div#lightmode.topAddBnr > div.inner > div.left  textlen=180 :: '이 누리집은 대한민국 공식 전자정부 누리집입니다. 공식 누리집 확인방법 열기 공식 누리집 주소 확인하기 go.kr 주소를 사용하는 누리집은 대한'
+
+[ATTACH candidates]
+   ul.file-list > li > a href=/crawler/Info/fileDown.do?crlAttachId=10041416 onclick= text='(붙임 1) 공고문.pdf'
+   ul.file-list > li > a href=/crawler/Info/fileDown.do?crlAttachId=10041417 onclick= text='(붙임 2) 서식1-5.hwp'
+[DATES] sample: ['2026-12-09', '2026-12-23', '2026-12-09', '2026-12-23']
