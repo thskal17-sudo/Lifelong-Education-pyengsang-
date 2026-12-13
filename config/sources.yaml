@@ -999,7 +999,8 @@ sources:
       require_region: true
       # 본문 칸에 '지역 대구' 같은 지역 항목이 있다. 페이지 전체를 읽으면 하단 참여기관 목록
       # (부산문화재단·울산문화관광재단 …)에 걸려 모든 공고가 부·울·경으로 잡힌다
-      detail: { fetch: true, body_selector: div.supt-det, attachment_selector: ul.file-list a }
+      # 첨부(공고문 PDF·HWP)는 바로 내려받으면 404 라 읽지 않는다 (2026-12-13)
+      detail: { fetch: true, body_selector: div.supt-det }
     notes: >-
       robots.txt 없음(404). 목록 search.do 는 정적 HTML(카드 div.type-card ul.card > li, 제목 a.title,
       상세 onclick goView(docid, 기관, seNo) → view.do 를 GET 으로 연다). 목록에는 게시일이 없고 마감일만 있다.
