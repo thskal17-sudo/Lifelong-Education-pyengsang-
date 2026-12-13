@@ -1,0 +1,168 @@
+====================================================================================================
+URL: https://artnuri.or.kr/crawler/info/search.do?key=2301170002&sc_text=강사
+status=200 final=https://artnuri.or.kr/crawler/info/search.do?key=2301170002&sc_text=%EA%B0%95%EC%82%AC encoding=UTF-8 bytes=123809
+title: 지원사업 찾기 | 아트누리
+
+[LIST] div.program-list > div.type.type-card > ul.card  items=10
+   li: li -> 진행중 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N 주관기관 지원대상 전체 마감일 2026-12-20 324 #노원문화재단 #기타 상세보기
+      span.state-st2.prog :: own='진행중' all='진행중'
+      a.title href=#none onclick=goView('NOWON_NOTICE_20261210045206001', '노원문화재단','001') :: own='2027년 노원문화재단 문화시설 상반기 정기대관 공고 N' all='2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+      ul.txt :: own='' all='주관기관 지원대상 전체 마감일 2026-12-20'
+      li.organ :: own='' all='주관기관'
+      strong :: own='주관기관' all='주관기관'
+      li :: own='' all='지원대상 전체'
+
+[LIST] div.program-list > div.type.type-list.on > ul.list  items=10
+   li: li -> 진 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N 지원대상 전체 마감일 2026-12-20 324
+      div.left :: own='20230210 jmw' all='진 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+      a.title href=#none onclick=goView('NOWON_NOTICE_20261210045206001', '노원문화재단','001') :: own='2027년 노원문화재단 문화시설 상반기 정기대관 공고 N' all='진 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+      span.state-st.prog :: own='진' all='진'
+      div.right :: own='' all='지원대상 전체 마감일 2026-12-20 324'
+      ul.txt :: own='2025 02 14 jmw' all='지원대상 전체 마감일 2026-12-20 324'
+      li :: own='' all='지원대상 전체'
+[DATES] sample: ['2026-12-20', '2026-12-21', '2026-12-31', '2026-12-21', '2026-12-23']
+
+[ANCHORS] most common link paths
+   x10 div.type.type-card > ul.card > li > a.title  href=#none {'onclick': "goView('NOWON_NOTICE_20261210045206001',"} text='2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+      row? li :: '진행중 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N 주관기관 지원대상 전체 마감일 2026-12-20 324 #노원문화재단 #기타 상세보기'
+   x10 ul.list > li > div.left > a.title  href=#none {'onclick': "goView('NOWON_NOTICE_20261210045206001',"} text='진 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+      row? div.left :: '진 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+
+[LINKS] board candidates (3)
+   '알림마당' -> https://artnuri.or.kr/bbs/list.do?key=2301170008
+   '행사소식' -> https://artnuri.or.kr/bbs/list.do?key=2409090002
+   '공고등록신청' -> https://artnuri.or.kr/pbanc/aply/list.do?key=2409110001
+====================================================================================================
+URL: https://artnuri.or.kr/crawler/info/search.do?key=2301170002&sc_keyword=강사
+status=200 final=https://artnuri.or.kr/crawler/info/search.do?key=2301170002&sc_keyword=%EA%B0%95%EC%82%AC encoding=UTF-8 bytes=123812
+title: 지원사업 찾기 | 아트누리
+
+[LIST] div.program-list > div.type.type-card > ul.card  items=10
+   li: li -> 진행중 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N 주관기관 지원대상 전체 마감일 2026-12-20 324 #노원문화재단 #기타 상세보기
+      span.state-st2.prog :: own='진행중' all='진행중'
+      a.title href=#none onclick=goView('NOWON_NOTICE_20261210045206001', '노원문화재단','001') :: own='2027년 노원문화재단 문화시설 상반기 정기대관 공고 N' all='2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+      ul.txt :: own='' all='주관기관 지원대상 전체 마감일 2026-12-20'
+      li.organ :: own='' all='주관기관'
+      strong :: own='주관기관' all='주관기관'
+      li :: own='' all='지원대상 전체'
+
+[LIST] div.program-list > div.type.type-list.on > ul.list  items=10
+   li: li -> 진 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N 지원대상 전체 마감일 2026-12-20 324
+      div.left :: own='20230210 jmw' all='진 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+      a.title href=#none onclick=goView('NOWON_NOTICE_20261210045206001', '노원문화재단','001') :: own='2027년 노원문화재단 문화시설 상반기 정기대관 공고 N' all='진 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+      span.state-st.prog :: own='진' all='진'
+      div.right :: own='' all='지원대상 전체 마감일 2026-12-20 324'
+      ul.txt :: own='2025 02 14 jmw' all='지원대상 전체 마감일 2026-12-20 324'
+      li :: own='' all='지원대상 전체'
+[DATES] sample: ['2026-12-20', '2026-12-21', '2026-12-31', '2026-12-21', '2026-12-23']
+
+[ANCHORS] most common link paths
+   x10 div.type.type-card > ul.card > li > a.title  href=#none {'onclick': "goView('NOWON_NOTICE_20261210045206001',"} text='2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+      row? li :: '진행중 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N 주관기관 지원대상 전체 마감일 2026-12-20 324 #노원문화재단 #기타 상세보기'
+   x10 ul.list > li > div.left > a.title  href=#none {'onclick': "goView('NOWON_NOTICE_20261210045206001',"} text='진 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+      row? div.left :: '진 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+
+[LINKS] board candidates (3)
+   '알림마당' -> https://artnuri.or.kr/bbs/list.do?key=2301170008
+   '행사소식' -> https://artnuri.or.kr/bbs/list.do?key=2409090002
+   '공고등록신청' -> https://artnuri.or.kr/pbanc/aply/list.do?key=2409110001
+====================================================================================================
+URL: https://artnuri.or.kr/crawler/info/search.do?key=2301170002&searchKeyword=강사
+status=200 final=https://artnuri.or.kr/crawler/info/search.do?key=2301170002&searchKeyword=%EA%B0%95%EC%82%AC encoding=UTF-8 bytes=123815
+title: 지원사업 찾기 | 아트누리
+
+[LIST] div.program-list > div.type.type-card > ul.card  items=10
+   li: li -> 진행중 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N 주관기관 지원대상 전체 마감일 2026-12-20 324 #노원문화재단 #기타 상세보기
+      span.state-st2.prog :: own='진행중' all='진행중'
+      a.title href=#none onclick=goView('NOWON_NOTICE_20261210045206001', '노원문화재단','001') :: own='2027년 노원문화재단 문화시설 상반기 정기대관 공고 N' all='2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+      ul.txt :: own='' all='주관기관 지원대상 전체 마감일 2026-12-20'
+      li.organ :: own='' all='주관기관'
+      strong :: own='주관기관' all='주관기관'
+      li :: own='' all='지원대상 전체'
+
+[LIST] div.program-list > div.type.type-list.on > ul.list  items=10
+   li: li -> 진 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N 지원대상 전체 마감일 2026-12-20 324
+      div.left :: own='20230210 jmw' all='진 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+      a.title href=#none onclick=goView('NOWON_NOTICE_20261210045206001', '노원문화재단','001') :: own='2027년 노원문화재단 문화시설 상반기 정기대관 공고 N' all='진 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+      span.state-st.prog :: own='진' all='진'
+      div.right :: own='' all='지원대상 전체 마감일 2026-12-20 324'
+      ul.txt :: own='2025 02 14 jmw' all='지원대상 전체 마감일 2026-12-20 324'
+      li :: own='' all='지원대상 전체'
+[DATES] sample: ['2026-12-20', '2026-12-21', '2026-12-31', '2026-12-21', '2026-12-23']
+
+[ANCHORS] most common link paths
+   x10 div.type.type-card > ul.card > li > a.title  href=#none {'onclick': "goView('NOWON_NOTICE_20261210045206001',"} text='2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+      row? li :: '진행중 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N 주관기관 지원대상 전체 마감일 2026-12-20 324 #노원문화재단 #기타 상세보기'
+   x10 ul.list > li > div.left > a.title  href=#none {'onclick': "goView('NOWON_NOTICE_20261210045206001',"} text='진 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+      row? div.left :: '진 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+
+[LINKS] board candidates (3)
+   '알림마당' -> https://artnuri.or.kr/bbs/list.do?key=2301170008
+   '행사소식' -> https://artnuri.or.kr/bbs/list.do?key=2409090002
+   '공고등록신청' -> https://artnuri.or.kr/pbanc/aply/list.do?key=2409110001
+====================================================================================================
+URL: https://artnuri.or.kr/crawler/info/search.do?key=2301170002&sc_searchWrd=강사
+status=200 final=https://artnuri.or.kr/crawler/info/search.do?key=2301170002&sc_searchWrd=%EA%B0%95%EC%82%AC encoding=UTF-8 bytes=123814
+title: 지원사업 찾기 | 아트누리
+
+[LIST] div.program-list > div.type.type-card > ul.card  items=10
+   li: li -> 진행중 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N 주관기관 지원대상 전체 마감일 2026-12-20 324 #노원문화재단 #기타 상세보기
+      span.state-st2.prog :: own='진행중' all='진행중'
+      a.title href=#none onclick=goView('NOWON_NOTICE_20261210045206001', '노원문화재단','001') :: own='2027년 노원문화재단 문화시설 상반기 정기대관 공고 N' all='2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+      ul.txt :: own='' all='주관기관 지원대상 전체 마감일 2026-12-20'
+      li.organ :: own='' all='주관기관'
+      strong :: own='주관기관' all='주관기관'
+      li :: own='' all='지원대상 전체'
+
+[LIST] div.program-list > div.type.type-list.on > ul.list  items=10
+   li: li -> 진 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N 지원대상 전체 마감일 2026-12-20 324
+      div.left :: own='20230210 jmw' all='진 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+      a.title href=#none onclick=goView('NOWON_NOTICE_20261210045206001', '노원문화재단','001') :: own='2027년 노원문화재단 문화시설 상반기 정기대관 공고 N' all='진 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+      span.state-st.prog :: own='진' all='진'
+      div.right :: own='' all='지원대상 전체 마감일 2026-12-20 324'
+      ul.txt :: own='2025 02 14 jmw' all='지원대상 전체 마감일 2026-12-20 324'
+      li :: own='' all='지원대상 전체'
+[DATES] sample: ['2026-12-20', '2026-12-21', '2026-12-31', '2026-12-21', '2026-12-23']
+
+[ANCHORS] most common link paths
+   x10 div.type.type-card > ul.card > li > a.title  href=#none {'onclick': "goView('NOWON_NOTICE_20261210045206001',"} text='2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+      row? li :: '진행중 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N 주관기관 지원대상 전체 마감일 2026-12-20 324 #노원문화재단 #기타 상세보기'
+   x10 ul.list > li > div.left > a.title  href=#none {'onclick': "goView('NOWON_NOTICE_20261210045206001',"} text='진 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+      row? div.left :: '진 2027년 노원문화재단 문화시설 상반기 정기대관 공고 N'
+
+[LINKS] board candidates (3)
+   '알림마당' -> https://artnuri.or.kr/bbs/list.do?key=2301170008
+   '행사소식' -> https://artnuri.or.kr/bbs/list.do?key=2409090002
+   '공고등록신청' -> https://artnuri.or.kr/pbanc/aply/list.do?key=2409110001
+====================================================================================================
+URL: https://artnuri.or.kr/crawler/info/search.do?key=2301170002&sc_hash=강사
+status=200 final=https://artnuri.or.kr/crawler/info/search.do?key=2301170002&sc_hash=%EA%B0%95%EC%82%AC encoding=UTF-8 bytes=82980
+title: 지원사업 찾기 | 아트누리
+[DATES] sample: []
+
+[RETRY without noise filter]
+
+[LIST] nav#gnb-box.gnb-box > div.gnb-wrap > ul#gnb.gnb  items=5
+   li: li -> 아트누리 소개 이용안내 한국지역 문화지원협의회 정보제공기관
+      a.gnb-title href=/content.do?key=2409100002 onclick= :: own='아트누리' all='아트누리'
+      ul.lnb-list1 :: own='' all='소개 이용안내 한국지역 문화지원협의회 정보제공기관'
+      li :: own='' all='소개'
+      a href=/content.do?key=2409100002 onclick= :: own='소개' all='소개'
+      li :: own='' all='이용안내'
+      a href=/content.do?key=2409100003 onclick= :: own='이용안내' all='이용안내'
+
+[LIST] ul.lnb-list1 > li > ul.lnb-list2  items=11
+   li: li -> 예술활동증명
+      a href=https://www.kawf.kr/social/sub01_1.do onclick= attrs={'target': '_blank'} :: own='예술활동증명' all='예술활동증명'
+[DATES] sample: []
+
+[ANCHORS] most common link paths
+   x1 div#chk_nuri.chkNuriAddrBnr > div.inner > p > a  href=https://uiux.egovframe.go.kr/search.do?query=artnuri.or.kr {'target': '_blank', 'title': '새창 열림'} text='운영중인 공식 누리집보기'
+      row? div.inner :: '공식 누리집 주소 확인하기 go.kr 주소를 사용하는 누리집은 대한민국 정부기관이 관리하는 누리집입니다. 이 밖에 or.kr 또는 .kr등 다른 도메인 주소를 사용하고 있다면 아래 URL에서 도메인 주소를 확인해 보'
+   x1 div.con-body > div.inner > div.history.relative > a.open-btn  href=#none {'title': '최근 조회한 정보 열기', 'onclick': 'getHistoryList(1);'} text='VIEW HISTORY'
+      row? div.history.relative :: 'VIEW HISTORY 최근 조회한 정보 닫기 버튼 전체 3 전체삭제'
+
+[LINKS] board candidates (3)
+   '알림마당' -> https://artnuri.or.kr/bbs/list.do?key=2301170008
+   '행사소식' -> https://artnuri.or.kr/bbs/list.do?key=2409090002
+   '공고등록신청' -> https://artnuri.or.kr/pbanc/aply/list.do?key=2409110001
