@@ -20,7 +20,7 @@ from .extract.attachments import extract_text, file_extension, filename_from_url
 from .extract.deadline import KST, DeadlineType, parse_deadline, parse_known_format
 from .models import Posting, RawPosting, RunLog, SourceRef, SourceRunResult, Status
 from .models import FIELD_NAMES
-from .normalize import clean_url, extract_regions, mask_pii, normalize_title, standardize_org, strip_surrogates, tidy_body
+from .normalize import clean_url, extract_regions, mask_pii, mentions_target_region, normalize_title, standardize_org, strip_surrogates, tidy_body
 from .store import Store
 
 log = logging.getLogger("gia")
@@ -57,6 +57,11 @@ def build_posting(raw: RawPosting, cfg: SourceConfig, bundle: ConfigBundle, now:
     title, flags = normalize_title(strip_surrogates(raw.title))
     org = standardize_org(raw.org_name or cfg.adapter.get("org_name") or cfg.name, bundle.aliases)  # adapter.org_name: 게시판 이름 대신 쓸 기관명
     body = mask_pii(raw.body_text or "")
+    if cfg.adapter.get("require_region") and not mentions_target_region(
+            " ".join([title, org, raw.region_text or "", body[:3000]])):
+        # 전국 공고를 모으는 곳(아트누리)은 부·울·경을 스스로 밝힌 공고만 받는다.
+        # 타지역 감점(-50)만으로는 지역을 안 밝힌 타지역 공고(대구 '수성문화재단 강사풀')가 남는다
+        return None
     rule = score_posting(title, body, raw.region_text, org, source_regions=cfg.region_hint)
     if rule.score < cs.review_threshold:
         return None
