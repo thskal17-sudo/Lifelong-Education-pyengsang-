@@ -997,7 +997,9 @@ sources:
       paging: { max_pages: 8 }
       # 전국 공고라 부·울·경을 스스로 밝힌 것만 받는다 (gia/pipeline.py)
       require_region: true
-      detail: { fetch: true }
+      # 본문 칸에 '지역 대구' 같은 지역 항목이 있다. 페이지 전체를 읽으면 하단 참여기관 목록
+      # (부산문화재단·울산문화관광재단 …)에 걸려 모든 공고가 부·울·경으로 잡힌다
+      detail: { fetch: true, body_selector: div.supt-det, attachment_selector: ul.file-list a }
     notes: >-
       robots.txt 없음(404). 목록 search.do 는 정적 HTML(카드 div.type-card ul.card > li, 제목 a.title,
       상세 onclick goView(docid, 기관, seNo) → view.do 를 GET 으로 연다). 목록에는 게시일이 없고 마감일만 있다.
