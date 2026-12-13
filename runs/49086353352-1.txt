@@ -1,0 +1,119 @@
+====================================================================================================
+URL: https://life.kaya.ac.kr/board/basicView.do?bbsId=BBSMSTR_000000000462&nttId=32435
+status=404 final=https://life.kaya.ac.kr/board/basicView.do?bbsId=BBSMSTR_000000000462&nttId=32435 encoding=utf-8 bytes=806
+title: ERROR
+body (short):  <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd"> <html> <head> <meta http-equiv="Content-Type" content="text/html; charset=utf-8" > <meta http-equiv="content-language" content="ko"> <title>ERROR</title> </head> <body> <table width="100%" height="100%" border="0" cellpadding="0" cellspacing="0"> <tr> <td width="100%" height="100%" align="center" valign="middle" style="padding-top:150px;"><table border="0" cellspacing="0" cellpadding="0"> <tr> <td><span style="font-family:Tahoma; font-weight:bold; color:#000000; line-height:150%; width:440px
+====================================================================================================
+URL: https://life.kaya.ac.kr/board/basicDetail.do?bbsId=BBSMSTR_000000000462&nttId=32435
+status=404 final=https://life.kaya.ac.kr/board/basicDetail.do?bbsId=BBSMSTR_000000000462&nttId=32435 encoding=utf-8 bytes=806
+title: ERROR
+body (short):  <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd"> <html> <head> <meta http-equiv="Content-Type" content="text/html; charset=utf-8" > <meta http-equiv="content-language" content="ko"> <title>ERROR</title> </head> <body> <table width="100%" height="100%" border="0" cellpadding="0" cellspacing="0"> <tr> <td width="100%" height="100%" align="center" valign="middle" style="padding-top:150px;"><table border="0" cellspacing="0" cellpadding="0"> <tr> <td><span style="font-family:Tahoma; font-weight:bold; color:#000000; line-height:150%; width:440px
+====================================================================================================
+URL: https://life.kaya.ac.kr/board/view.do?bbsId=BBSMSTR_000000000462&nttId=32435
+status=404 final=https://life.kaya.ac.kr/board/view.do?bbsId=BBSMSTR_000000000462&nttId=32435 encoding=utf-8 bytes=806
+title: ERROR
+body (short):  <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd"> <html> <head> <meta http-equiv="Content-Type" content="text/html; charset=utf-8" > <meta http-equiv="content-language" content="ko"> <title>ERROR</title> </head> <body> <table width="100%" height="100%" border="0" cellpadding="0" cellspacing="0"> <tr> <td width="100%" height="100%" align="center" valign="middle" style="padding-top:150px;"><table border="0" cellspacing="0" cellpadding="0"> <tr> <td><span style="font-family:Tahoma; font-weight:bold; color:#000000; line-height:150%; width:440px
+====================================================================================================
+URL: https://life.kaya.ac.kr/board/basic.do?bbsId=BBSMSTR_000000000462&nttId=32435&mode=view
+status=200 final=https://life.kaya.ac.kr/board/basic.do?bbsId=BBSMSTR_000000000462&nttId=32435&mode=view encoding=utf-8 bytes=23921
+title: 가야대학교
+
+[BODY candidates]
+   div.inner > div > div.scroll1cont.t1-wrap  textlen=544 :: '표내용 설명 번호 제목 작성자 작성일 조회수 213 장애인활동지원사 교육신청 상시모집 안내(1월 수업) 평생교육원 2026-11-09 257 2'
+   div#subcontent.board > div.inner > div  textlen=544 :: '표내용 설명 번호 제목 작성자 작성일 조회수 213 장애인활동지원사 교육신청 상시모집 안내(1월 수업) 평생교육원 2026-11-09 257 2'
+
+[ATTACH candidates]
+[DATES] sample: ['2026-11-09', '2026-10-13', '2026-10-12', '2026-10-01', '2026-09-30', '2026-09-04', '2026-08-20', '2026-08-20']
+====================================================================================================
+URL: https://soc.inje.ac.kr/m/comm/01.php?bbs_id=notice&doc_num=303
+status=200 final=https://soc.inje.ac.kr/m/comm/01.php?bbs_id=notice&doc_num=303 encoding=euc-kr bytes=25235
+title: 인제대학교 부설 미래교육원
+[DATES] sample: []
+
+[RETRY without noise filter]
+
+[LIST] div.navi_bg > div.nav > ul.subnav1  items=7
+   li: li.navi_set -> 교육원소개 - 원장 인사말 - 연혁 - 직원소개 - 찾아오시는길
+      div :: own='교육원소개' all='교육원소개'
+      ul.subnav :: own='' all='- 원장 인사말 - 연혁 - 직원소개 - 찾아오시는길'
+      li :: own='' all='- 원장 인사말'
+      a href=/m/about/01.php onclick= attrs={'target': '_self'} :: own='- 원장 인사말' all='- 원장 인사말'
+      li :: own='' all='- 연혁'
+      a href=/m/about/02.php onclick= attrs={'target': '_self'} :: own='- 연혁' all='- 연혁'
+
+[LIST] div#lnb_wrap > div.lnb_area > ul.ul_1st  items=13
+   li: li -> 교육원소개 원장 인사말 연혁 직원소개 찾아오시는길
+      a href=/m/about/01.php onclick= attrs={'target': '_self'} :: own='교육원소개  <i class="fas fa-angle-down"></i>' all='교육원소개'
+      ul.ul_2nd :: own='' all='원장 인사말 연혁 직원소개 찾아오시는길'
+      li :: own='' all='원장 인사말'
+      a href=/m/about/01.php onclick= attrs={'target': '_self'} :: own='원장 인사말' all='원장 인사말'
+      li :: own='' all='연혁'
+      a href=/m/about/02_03.php onclick= attrs={'target': '_self'} :: own='연혁' all='연혁'
+[DATES] sample: []
+
+[ANCHORS] most common link paths
+   x1 div.top_link > ul > li > a  href=https://www.gndamoa.or.kr/ {'target': '_blank'} text='경상남도평생교육진흥원'
+      row? li :: '경상남도평생교육진흥원'
+
+[LINKS] board candidates (3)
+   '- 공지사항' -> https://soc.inje.ac.kr/m/credit/03.php
+   '- 공지사항' -> https://soc.inje.ac.kr/m/comm/01.php
+   '- 강사님' -> https://soc.inje.ac.kr/m/mypage/01.php
+====================================================================================================
+URL: https://soc.inje.ac.kr/bbs/list.php?bbs_id=notice
+status=200 final=https://soc.inje.ac.kr/bbs/list.php?bbs_id=notice encoding=euc-kr bytes=19666
+title: 인제대학교 평생교육원 > 공지사항
+
+[TABLE] div > table  rows=49
+   row: tr -> td.bbs:번호 | td.bbs:제목 | td.bbs:작성자 | td.bbs:작성일 | td.bbs:조회
+      td.bbs :: own='번호' all='번호'
+      td.bbs :: own='제목' all='제목'
+      td.bbs :: own='작성자' all='작성자'
+      td.bbs :: own='작성일' all='작성일'
+      td.bbs :: own='조회' all='조회'
+
+[TABLE] tr > td > table  rows=43
+   row: tr -> td:
+
+[TABLE] tr > td > table  rows=2
+   row: tr -> td:1 2 3 4 5 6 7
+      td :: own='' all='1 2 3 4 5 6 7'
+      b :: own='1' all='1'
+      a.bbs href=./list.php?&bbs_id=notice&page=2 onclick= :: own='2' all='2'
+      a.bbs href=./list.php?&bbs_id=notice&page=3 onclick= :: own='3' all='3'
+      a.bbs href=./list.php?&bbs_id=notice&page=4 onclick= :: own='4' all='4'
+      a.bbs href=./list.php?&bbs_id=notice&page=5 onclick= :: own='5' all='5'
+
+[TABLE] tr > td > table  rows=3
+   row: tr -> td:
+
+[PAGING] ./list.php?&bbs_id=notice&page=2
+[DATES] sample: ['2026-12-04', '2026-11-11', '2026-04-14', '2023-02-14', '2021-08-25']
+
+[ANCHORS] most common link paths
+   x20 form > tr > td > a.bbs  href=./view.php?&bbs_id=notice&page=&doc_num=303  text='2026학년도 겨울학기 모집요강'
+      row? tr :: '2026학년도 겨울학기 모집요강 관리자 2026-12-04 256'
+
+[LINKS] board candidates (27)
+   '2026학년도 겨울학기 모집요강' -> https://soc.inje.ac.kr/bbs/view.php?&bbs_id=notice&page=&doc_num=303
+   '2027년 산림치유지도사 평가(시험) 시행 공고 안내' -> https://soc.inje.ac.kr/bbs/view.php?&bbs_id=notice&page=&doc_num=302
+   '국민내일배움카드 발급신청 방법 안내' -> https://soc.inje.ac.kr/bbs/view.php?&bbs_id=notice&page=&doc_num=279
+   '미래교육원 약도,교내 주차 가능 구역 안내' -> https://soc.inje.ac.kr/bbs/view.php?&bbs_id=notice&page=&doc_num=247
+   '미래교육원 강좌 환불 안내' -> https://soc.inje.ac.kr/bbs/view.php?&bbs_id=notice&page=&doc_num=231
+   '[무료특강안내] 여름철 피부 케어 화장품 만들기(김해글' -> https://soc.inje.ac.kr/bbs/view.php?&bbs_id=notice&page=&doc_num=299
+====================================================================================================
+URL: https://soc.inje.ac.kr/bbs/board.php?bbs_id=notice
+status=200 final=http://html.gukbi.kr/404.html encoding=euc-kr bytes=2958
+title: 404 Not found Error
+[DATES] sample: []
+
+[RETRY without noise filter]
+[DATES] sample: []
+====================================================================================================
+URL: https://soc.inje.ac.kr/comm/01.php
+status=200 final=http://html.gukbi.kr/404.html encoding=euc-kr bytes=2958
+title: 404 Not found Error
+[DATES] sample: []
+
+[RETRY without noise filter]
+[DATES] sample: []
