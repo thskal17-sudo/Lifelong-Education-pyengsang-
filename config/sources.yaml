@@ -986,6 +986,8 @@ sources:
     adapter:
       type: html_list
       tls_verify: false   # 인증서 체인 문제 (#13)
+      timeout_sec: 45     # 12-15부터 기본 대기 시간 안에 응답 못 함 (사이트는 살아 있음, probe 확인)
+      retries: 3
       org_name: 경남정보대학교 평생교육원
       list_url: https://cei.kit.ac.kr/cei/index.php?pCode=MN0000028
       row_selector: table.board-list-table tbody tr
