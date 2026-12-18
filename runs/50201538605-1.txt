@@ -1,0 +1,18 @@
+::group::probe dongseo_lifelong
+INFO gia.http: [http] 나가는 경로: 한국 사이트(.kr)는 국내 중계(KR_PROXY_URL), 나머지는 러너 IP 직접
+INFO httpx: HTTP Request: GET https://uni.dongseo.ac.kr/robots.txt "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: GET https://uni.dongseo.ac.kr/continuing/index.php?pCode=MN4000068 "HTTP/1.1 200 OK"
+[probe] 동서대학교 평생교육원 일반과정 공지사항: 목록 0건
+::endgroup::
+::group::probe dongseo_lifelong_credit
+INFO gia.http: [http] 나가는 경로: 한국 사이트(.kr)는 국내 중계(KR_PROXY_URL), 나머지는 러너 IP 직접
+INFO httpx: HTTP Request: GET https://uni.dongseo.ac.kr/robots.txt "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: GET https://uni.dongseo.ac.kr/continuing/index.php?pCode=MN4000069 "HTTP/1.1 200 OK"
+[probe] 동서대학교 평생교육원 학점은행제 공지사항: 목록 0건
+::endgroup::
+::group::probe dongseo_lifelong_50plus
+INFO gia.http: [http] 나가는 경로: 한국 사이트(.kr)는 국내 중계(KR_PROXY_URL), 나머지는 러너 IP 직접
+INFO httpx: HTTP Request: GET https://uni.dongseo.ac.kr/robots.txt "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: GET https://uni.dongseo.ac.kr/continuing/index.php?pCode=MN4000075 "HTTP/1.1 200 OK"
+[probe] 동서대학교 평생교육원 50+생애재설계대학 게시판: 목록 0건
+::endgroup::
