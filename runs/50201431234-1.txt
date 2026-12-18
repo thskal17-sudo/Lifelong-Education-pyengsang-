@@ -1,0 +1,37 @@
+====================================================================================================
+URL: https://uni.dongseo.ac.kr/continuing/index.php?pCode=MN4000068
+status=200 final=https://uni.dongseo.ac.kr/continuing/index.php?pCode=MN4000068 encoding=utf-8 bytes=34175
+title: 동서대학교 평생교육원 일반과정 |
+
+[TABLE] div#contents > div.board-wrap > table.isDataList.board-list-table  rows=3
+   row: tr -> th.f-num.first:번호 | th.f-tit:제목 | th.f-nm:작성자 | th.f-date:등록일 | th.f-hits.last:조회
+   row: tr.isnotice -> td.f-num.num: | td.f-tit.subject:이차전지 전문가 양성과정 모집 | td.f-nm.writer:평생교육원 | td.f-date.date:2026-03-09 | td.f-hits.read:187
+      td.f-tit.subject :: own='' all='이차전지 전문가 양성과정 모집'
+      p :: own='' all='이차전지 전문가 양성과정 모집'
+      a href=/continuing/index.php?pCode=MN4000068&mode=view&idx=1348 onclick= :: own='' all='이차전지 전문가 양성과정 모집'
+      span :: own='이차전지 전문가 양성과정 모집' all='이차전지 전문가 양성과정 모집'
+      td.f-nm.writer :: own='' all='평생교육원'
+      p :: own='평생교육원' all='평생교육원'
+      td.f-date.date :: own='' all='2026-03-09'
+      p :: own='2026-03-09' all='2026-03-09'
+      td.f-hits.read :: own='' all='187'
+      p :: own='187' all='187'
+[DATES] sample: ['2026-03-09', '2025-08-29']
+
+[ANCHORS] most common link paths
+   x1 dd#cnavi_1.sub-list > ul > li#MN4000008.mn_l1 > a.mn_a1  href=/continuing/index.php?pCode=MN4000024  text='50+생애재설계대학'
+      row? li#MN4000008.mn_l1 :: '50+생애재설계대학'
+   x1 tr.isnotice > td.f-tit.subject > p > a  href=/continuing/index.php?pCode=MN4000068&mode=view&idx=1348  text='이차전지 전문가 양성과정 모집'
+      row? tr.isnotice :: '이차전지 전문가 양성과정 모집 평생교육원 2026-03-09 187'
+   x1 tr.child_1 > td.f-tit.subject > p > a  href=/continuing/index.php?pCode=MN4000068&mode=view&idx=1347  text='BADA시민대학 (BADA : Busan Asia DaVinci Acad'
+      row? tr.child_1 :: '1 BADA시민대학 (BADA : Busan Asia DaVinci Academy) 참여 기관 모집 평생교육원 2025-08-29 187'
+
+[LINKS] board candidates (5)
+   '모집요강' -> https://uni.dongseo.ac.kr/continuing/index.php?pCode=MN4000031
+   '공지사항' -> https://uni.dongseo.ac.kr/continuing/index.php?pCode=MN4000069
+   '공지사항' -> https://uni.dongseo.ac.kr/continuing/index.php?pCode=MN4000068
+   '이차전지 전문가 양성과정 모집' -> https://uni.dongseo.ac.kr/continuing/index.php?pCode=MN4000068&mode=view&idx=1348
+   'BADA시민대학 (BADA : Busan Asia Da' -> https://uni.dongseo.ac.kr/continuing/index.php?pCode=MN4000068&mode=view&idx=1347
+::group::probe dongseo_lifelong,dongseo_lifelong_credit,dongseo_lifelong_50plus
+소스 없음: dongseo_lifelong,dongseo_lifelong_credit,dongseo_lifelong_50plus
+::endgroup::

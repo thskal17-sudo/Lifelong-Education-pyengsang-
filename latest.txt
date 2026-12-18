@@ -1,56 +1,37 @@
 ====================================================================================================
-URL: https://cei.kit.ac.kr/cei/index.php?pCode=MN0000028
-  (ssl verify failed, retrying without verification)
-status=200 final=https://cei.kit.ac.kr/cei/index.php?pCode=MN0000028 encoding=utf-8 bytes=44686
-title: 공지사항>정보광장 | 평생교육원
+URL: https://uni.dongseo.ac.kr/continuing/index.php?pCode=MN4000068
+status=200 final=https://uni.dongseo.ac.kr/continuing/index.php?pCode=MN4000068 encoding=utf-8 bytes=34175
+title: 동서대학교 평생교육원 일반과정 |
 
-[TABLE] div#contents > div.board-wrap > table.isDataList.board-list-table  rows=26
+[TABLE] div#contents > div.board-wrap > table.isDataList.board-list-table  rows=3
    row: tr -> th.f-num.first:번호 | th.f-tit:제목 | th.f-nm:작성자 | th.f-date:등록일 | th.f-hits.last:조회
-   row: tr.isnotice -> td.f-num.num: | td.f-tit.subject:[보건의료아카데미] 2027년 국가자격(면허)소 | td.f-nm.writer:통합관리자 | td.f-date.date:2026-11-17 | td.f-hits.read:652
-      td.f-tit.subject :: own='' all='[보건의료아카데미] 2027년 국가자격(면허)소지자 요양보호사 자격증 과정 교육생 모집'
-      p :: own='' all='[보건의료아카데미] 2027년 국가자격(면허)소지자 요양보호사 자격증 과정 교육생 모집'
-      a href=/cei/index.php?pCode=MN0000028&mode=view&idx=180 onclick= :: own='' all='[보건의료아카데미] 2027년 국가자격(면허)소지자 요양보호사 자격증 과정 교육생 모집'
-      span :: own='[보건의료아카데미] 2027년 국가자격(면허)소지자 요양보호사 자격증 과' all='[보건의료아카데미] 2027년 국가자격(면허)소지자 요양보호사 자격증 과정 교육생 모집'
-      td.f-nm.writer :: own='' all='통합관리자'
-      p :: own='통합관리자' all='통합관리자'
-      td.f-date.date :: own='' all='2026-11-17'
-      p :: own='2026-11-17' all='2026-11-17'
-      td.f-hits.read :: own='' all='652'
-      p :: own='652' all='652'
-[DATES] sample: ['2026-11-17', '2026-11-17', '2026-11-17', '2026-11-11', '2026-11-09']
+   row: tr.isnotice -> td.f-num.num: | td.f-tit.subject:이차전지 전문가 양성과정 모집 | td.f-nm.writer:평생교육원 | td.f-date.date:2026-03-09 | td.f-hits.read:187
+      td.f-tit.subject :: own='' all='이차전지 전문가 양성과정 모집'
+      p :: own='' all='이차전지 전문가 양성과정 모집'
+      a href=/continuing/index.php?pCode=MN4000068&mode=view&idx=1348 onclick= :: own='' all='이차전지 전문가 양성과정 모집'
+      span :: own='이차전지 전문가 양성과정 모집' all='이차전지 전문가 양성과정 모집'
+      td.f-nm.writer :: own='' all='평생교육원'
+      p :: own='평생교육원' all='평생교육원'
+      td.f-date.date :: own='' all='2026-03-09'
+      p :: own='2026-03-09' all='2026-03-09'
+      td.f-hits.read :: own='' all='187'
+      p :: own='187' all='187'
+[DATES] sample: ['2026-03-09', '2025-08-29']
 
 [ANCHORS] most common link paths
-   x10 tr.isnotice > td.f-tit.subject > p > a  href=/cei/index.php?pCode=MN0000028&mode=view&idx=180  text='[보건의료아카데미] 2027년 국가자격(면허)소지자 요양보호사 자격증 과'
-      row? tr.isnotice :: '[보건의료아카데미] 2027년 국가자격(면허)소지자 요양보호사 자격증 과정 교육생 모집 통합관리자 2026-11-17 652'
-   x8 tr.child_1 > td.f-tit.subject > p > a  href=/cei/index.php?pCode=MN0000028&mode=view&idx=170  text='[보건아카데미] 치과보험청구사 2급 정규교육반 수강생 모집 안내(156기'
-      row? tr.child_1 :: '77 [보건아카데미] 치과보험청구사 2급 정규교육반 수강생 모집 안내(156기 일요반) 통합관리자 2026-09-10 919'
-   x7 tr.child_2 > td.f-tit.subject > p > a  href=/cei/index.php?pCode=MN0000028&mode=view&idx=169  text='[보건아카데미] 치과보험청구사 2급 정규교육반 수강생 모집 안내(155기'
-      row? tr.child_2 :: '76 [보건아카데미] 치과보험청구사 2급 정규교육반 수강생 모집 안내(155기 토요반) 통합관리자 2026-09-10 881'
+   x1 dd#cnavi_1.sub-list > ul > li#MN4000008.mn_l1 > a.mn_a1  href=/continuing/index.php?pCode=MN4000024  text='50+생애재설계대학'
+      row? li#MN4000008.mn_l1 :: '50+생애재설계대학'
+   x1 tr.isnotice > td.f-tit.subject > p > a  href=/continuing/index.php?pCode=MN4000068&mode=view&idx=1348  text='이차전지 전문가 양성과정 모집'
+      row? tr.isnotice :: '이차전지 전문가 양성과정 모집 평생교육원 2026-03-09 187'
+   x1 tr.child_1 > td.f-tit.subject > p > a  href=/continuing/index.php?pCode=MN4000068&mode=view&idx=1347  text='BADA시민대학 (BADA : Busan Asia DaVinci Acad'
+      row? tr.child_1 :: '1 BADA시민대학 (BADA : Busan Asia DaVinci Academy) 참여 기관 모집 평생교육원 2025-08-29 187'
 
-[LINKS] board candidates (20)
-   '교·강사 소개' -> https://cei.kit.ac.kr/cei/index.php?pCode=MN0000073
-   '공지사항' -> https://cei.kit.ac.kr/cei/index.php?pCode=MN0000028
-   '[보건의료아카데미] 2027년 국가자격(면허)소지자 요' -> https://cei.kit.ac.kr/cei/index.php?pCode=MN0000028&mode=view&idx=180
-   '[보건아카데미] 치과보험청구사 2급 정규교육반 수강생 ' -> https://cei.kit.ac.kr/cei/index.php?pCode=MN0000028&mode=view&idx=179
-   '[보건아카데미] 치과보험청구사 2급 정규교육반 수강생 ' -> https://cei.kit.ac.kr/cei/index.php?pCode=MN0000028&mode=view&idx=178
-   '[보건아카데미] 2027-1학기 제15기 방문간호 간호' -> https://cei.kit.ac.kr/cei/index.php?pCode=MN0000028&mode=view&idx=177
-   'KIT 커뮤니티 강좌 수강생 모집 안내' -> https://cei.kit.ac.kr/cei/index.php?pCode=MN0000028&mode=view&idx=176
-   '<2026-2학기(3분기, 4분기) 평생교육원 수강생 ' -> https://cei.kit.ac.kr/cei/index.php?pCode=MN0000028&mode=view&idx=171
-   '[일반아카데미] 나만의 가죽공예 소품만들기 과정 수강생' -> https://cei.kit.ac.kr/cei/index.php?pCode=MN0000028&mode=view&idx=152
-   '[국제뷰티아카데미] 미용기능장 국가시험 대비 교육생 모' -> https://cei.kit.ac.kr/cei/index.php?pCode=MN0000028&mode=view&idx=73
-   '[보건아카데미] 치과보험청구사 2급 정규교육반 수강생 ' -> https://cei.kit.ac.kr/cei/index.php?pCode=MN0000028&mode=view&idx=170
-   '[보건아카데미] 치과보험청구사 2급 정규교육반 수강생 ' -> https://cei.kit.ac.kr/cei/index.php?pCode=MN0000028&mode=view&idx=169
-   '[일반아카데미] 자개공예아트 강좌 수강생 모집' -> https://cei.kit.ac.kr/cei/index.php?pCode=MN0000028&mode=view&idx=166
-   '[보건아카데미] 치과보험청구사 2급 정규교육반 수강생 ' -> https://cei.kit.ac.kr/cei/index.php?pCode=MN0000028&mode=view&idx=165
-   '[보건아카데미] 치과보험청구사 2급 정규교육반 수강생 ' -> https://cei.kit.ac.kr/cei/index.php?pCode=MN0000028&mode=view&idx=164
-   '라인댄스 & 디카모델워킹 과정 수강생 모집' -> https://cei.kit.ac.kr/cei/index.php?pCode=MN0000028&mode=view&idx=160
-   '[보건의료아카데미] 치과보험청구사 2급 정규교육반 수강' -> https://cei.kit.ac.kr/cei/index.php?pCode=MN0000028&mode=view&idx=159
-   '[보건의료아카데미] 치과보험청구사 2급 정규교육반 수강' -> https://cei.kit.ac.kr/cei/index.php?pCode=MN0000028&mode=view&idx=158
-   '[요양보호사 보수교육] 2026년도 요양보호사 보수교육' -> https://cei.kit.ac.kr/cei/index.php?pCode=MN0000028&mode=view&idx=157
-   '[일반아카데미] 제5기 파크골프 1급 자격증 과정 수강' -> https://cei.kit.ac.kr/cei/index.php?pCode=MN0000028&mode=view&idx=156
-::group::probe kit_lifelong
-INFO gia.http: [http] 나가는 경로: 한국 사이트(.kr)는 국내 중계(KR_PROXY_URL), 나머지는 러너 IP 직접
-WARNING gia.http: [http] cei.kit.ac.kr: TLS 인증서 검증 비활성 (tls_verify: false)
-INFO httpx: HTTP Request: GET https://cei.kit.ac.kr/robots.txt "HTTP/1.1 200 OK"
-[probe] 경남정보대학교 평생교육원 공지사항: 목록 실패 — 재시도 실패: The read operation timed out
+[LINKS] board candidates (5)
+   '모집요강' -> https://uni.dongseo.ac.kr/continuing/index.php?pCode=MN4000031
+   '공지사항' -> https://uni.dongseo.ac.kr/continuing/index.php?pCode=MN4000069
+   '공지사항' -> https://uni.dongseo.ac.kr/continuing/index.php?pCode=MN4000068
+   '이차전지 전문가 양성과정 모집' -> https://uni.dongseo.ac.kr/continuing/index.php?pCode=MN4000068&mode=view&idx=1348
+   'BADA시민대학 (BADA : Busan Asia Da' -> https://uni.dongseo.ac.kr/continuing/index.php?pCode=MN4000068&mode=view&idx=1347
+::group::probe dongseo_lifelong,dongseo_lifelong_credit,dongseo_lifelong_50plus
+소스 없음: dongseo_lifelong,dongseo_lifelong_credit,dongseo_lifelong_50plus
 ::endgroup::
